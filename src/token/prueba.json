@@ -22862,24 +22862,6 @@
             "type": "color"
           }
         },
-        "secondary": {
-          "hover": {
-            "background": {
-              "value": "{surface.200}",
-              "type": "color"
-            }
-          },
-          "active": {
-            "background": {
-              "value": "{surface.400}",
-              "type": "color"
-            }
-          },
-          "color": {
-            "value": "{surface.950}",
-            "type": "color"
-          }
-        },
         "success": {
           "hover": {
             "background": {
@@ -23383,24 +23365,6 @@
             "type": "color"
           }
         },
-        "secondary": {
-          "hover": {
-            "background": {
-              "value": "{surface.900}",
-              "type": "color"
-            }
-          },
-          "active": {
-            "background": {
-              "value": "{surface.950}",
-              "type": "color"
-            }
-          },
-          "color": {
-            "value": "{surface.50}",
-            "type": "color"
-          }
-        },
         "success": {
           "hover": {
             "background": {
@@ -23446,13 +23410,13 @@
         "contrast": {
           "hover": {
             "background": {
-              "value": "{surface.900}",
+              "value": "{surface.50}",
               "type": "color"
             }
           },
           "active": {
             "background": {
-              "value": "{surface.950}",
+              "value": "{surface.100}",
               "type": "color"
             }
           },
@@ -23475,7 +23439,7 @@
         },
         "hover": {
           "color": {
-            "value": "{primary.100}",
+            "value": "{primary.900}",
             "type": "color"
           }
         },
