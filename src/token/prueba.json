@@ -23452,6 +23452,192 @@
       }
     }
   },
+  "PDE/primitive": {
+    "green": {
+      "50": {
+        "$type": "color",
+        "$value": "#f0fdf4"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#E9FFF8"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#C2FFED"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#9BFFE2"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#74FFD7"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#4DFFCC"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#26FFC0"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#0FD89E"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#00AF7D"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#008660"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#005E43"
+      }
+    },
+    "red": {
+      "50": {
+        "$type": "color",
+        "$value": "#fef2f2"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#FFF2F2"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#FAB6B6"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#ED7C7C"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#D94C4C"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#BE2424"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#AE1E27"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#9D182A"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#8C132B"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#790E2B"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#670A29"
+      }
+    },
+    "slate": {
+      "50": {
+        "$type": "color",
+        "$value": "#f8fafc"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#FBFCFF"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#F4F6FD"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#EAEDF8"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#DCDFEB"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#C1C6D6"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#A5ACC0"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#868FA9"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#707890"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#566077"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#3A455C"
+      }
+    },
+    "gray": {
+      "50": {
+        "$type": "color",
+        "$value": "#f9fafb"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#F5F5F5"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#E6E6E6"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#D8D8D8"
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#C8C8C8"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#B9B9B9"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#8F8F8F"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#7A7A7A"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#666666"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#525050"
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#3D3B3B"
+      }
+    }
+  },
   "PDE/semantic": {
     "primary": {
       "50": {
@@ -35729,31 +35915,59 @@
           }
         }
       },
-      "contrast": {
+      "danger": {
+        "background": {
+          "$type": "color",
+          "$value": "{red.500}"
+        },
         "hover": {
           "background": {
             "$type": "color",
-            "$value": "{surface.300}"
+            "$value": "{red.700}"
           },
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{surface.300}"
+              "$value": "{red.900}"
             }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "#ffffff"
           }
         },
-        "primary": {
-          "hover": {
+        "active": {
+          "background": {
+            "$type": "color",
+            "$value": "{red.950}"
+          },
+          "border": {
             "color": {
               "$type": "color",
-              "$value": "{surface.950}"
+              "$value": "{red.950}"
             }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "#ffffff"
           }
-        }
-      },
-      "info": {
+        },
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{red.700}"
+          }
+        },
+        "color": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
         "focus": {
           "ring": {
+            "color": {
+              "$type": "color",
+              "$value": "{red.700}"
+            },
             "shadow": {
               "$type": "boxShadow",
               "$value": {
@@ -35768,18 +35982,51 @@
           }
         }
       },
+      "disabled": {
+        "background": {
+          "color": {
+            "$type": "color",
+            "$value": "{gray.200}"
+          }
+        },
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{gray.200}"
+          }
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{gray.800}"
+        }
+      },
+      "focus": {
+        "ring": {
+          "shadow": {
+            "$type": "boxShadow",
+            "$value": {
+              "x": "0",
+              "y": "0",
+              "blur": "0",
+              "spread": "0",
+              "color": "#00000000",
+              "type": "dropShadow"
+            }
+          }
+        }
+      },
       "outlined": {
         "primary": {
           "hover": {
             "background": {
               "$type": "color",
-              "$value": "{primary.50}"
+              "$value": "{slate.200}"
             }
           },
           "active": {
             "background": {
               "$type": "color",
-              "$value": "{primary.100}"
+              "$value": "{slate.300}"
             }
           },
           "border": {
@@ -35793,29 +36040,113 @@
             "$value": "{primary.color}"
           }
         },
-        "secondary": {
+        "danger": {
           "hover": {
             "background": {
-              "$type": "color",
-              "$value": "{primary.50}"
+              "color": {
+                "$type": "color",
+                "$value": "{red.100}"
+              }
             }
           },
           "active": {
             "background": {
+              "color": {
+                "$type": "color",
+                "$value": "{red.200}"
+              }
+            },
+            "color": {
               "$type": "color",
-              "$value": "{primary.color}"
+              "$value": "{red.500}"
             }
           },
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{primary.color}"
+              "$value": "{red.700}"
             }
           },
-          "background": {
+          "color": {
             "$type": "color",
-            "$value": "{surface.0}"
+            "$value": "{red.700}"
+          }
+        },
+        "disabled": {
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{gray.800}"
+            }
           },
+          "color": {
+            "$type": "color",
+            "$value": "{gray.800}"
+          }
+        }
+      },
+      "text": {
+        "primary": {
+          "hover": {
+            "background": {
+              "$type": "color",
+              "$value": "{slate.200}"
+            }
+          },
+          "active": {
+            "background": {
+              "$type": "color",
+              "$value": "{slate.300}"
+            }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{primary.color}"
+          }
+        },
+        "danger": {
+          "hover": {
+            "background": {
+              "$type": "color",
+              "$value": "{red.100}"
+            }
+          },
+          "active": {
+            "background": {
+              "color": {
+                "$type": "color",
+                "$value": "{red.200}"
+              }
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{red.700}"
+            }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{red.500}"
+          }
+        },
+        "disabled": {
+          "color": {
+            "$type": "color",
+            "$value": "{gray.800}"
+          }
+        }
+      },
+      "link": {
+        "color": {
+          "$type": "color",
+          "$value": "{primary.color}"
+        },
+        "hover": {
+          "color": {
+            "$type": "color",
+            "$value": "{primary.900}"
+          }
+        },
+        "active": {
           "color": {
             "$type": "color",
             "$value": "{primary.color}"
@@ -35879,7 +36210,8 @@
         "aura/semantic/light": "enabled",
         "aura/component": "enabled",
         "aura/component/light": "enabled",
-        "app": "enabled"
+        "app": "enabled",
+        "PDE/primitive": "disabled"
       },
       "$figmaStyleReferences": {
         "form.field.shadow": "S:c68a04829bd172bf0a2ea10ab4246bafd74e9c5d,",
@@ -36085,7 +36417,6 @@
         "button.outlined.help.active.background": "120c6c847646d9fb5e673d1a7212226a3af58d5b",
         "button.outlined.help.border.color": "73658ec3ce31f786cd40dc8545a00acfe236d719",
         "button.outlined.help.color": "1ac63854f269f75bf667a6c1089b8187f5984e7d",
-        "button.outlined.danger.active.background": "8a10ef047a8d2c61d21cda2fedd2c206bd41fe9f",
         "button.outlined.danger.border.color": "558e31339cb54e25808b416dce5db78676b13ab0",
         "button.outlined.danger.color": "828bb4e3bfbf5c281ea2f1c63a4591e2aa94574f",
         "button.outlined.contrast.hover.background": "3994cd774d8b2f2745a9eca8cbf27d6d4e304540",
@@ -36114,7 +36445,6 @@
         "button.text.help.active.background": "bf0048448955c8e50d5b4162abea887a4cfad7a2",
         "button.text.help.color": "50d96df081b6d6f2b049846566c2d21f6cd5b81f",
         "button.text.danger.hover.background": "f240b46b959c187ca1b02786478e99e5f6180d5d",
-        "button.text.danger.active.background": "8d945e28f2cbdf73f2099db99321af1d7f044aa1",
         "button.text.danger.color": "3f9db6f88fc9adedd37526f509d57a4b514b389a",
         "button.text.plain.hover.background": "b941b6e2df4f4f9899a5c9686a28229e74cd87ec",
         "button.text.plain.active.background": "320338c2f750a775c9f5f4c443e67762d5384dcd",
@@ -38038,8 +38368,10 @@
         "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9",
         "button.outlined.primary.background": "8d700acd8a155252bb81498c25384959b130b543",
         "button.outlined.success.active.background.color": "852bfbd0c5baaf02503bbca1bd364116f4249033",
+        "button.text.success.active.color": "e77ad27d5bffe4ac96c2545494b01687ab23fe34",
         "button.outlined.danger.hover.background.color": "2874f6f652680f100f491b1c60f8fadd3c3f4d01",
-        "button.text.success.active.color": "e77ad27d5bffe4ac96c2545494b01687ab23fe34"
+        "button.outlined.danger.active.background.color": "8a10ef047a8d2c61d21cda2fedd2c206bd41fe9f",
+        "button.text.danger.active.background.color": "8d945e28f2cbdf73f2099db99321af1d7f044aa1"
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
       "$figmaModeId": "7225:0"
@@ -38054,7 +38386,8 @@
         "aura/semantic/dark": "enabled",
         "aura/component": "enabled",
         "aura/component/dark": "enabled",
-        "app": "enabled"
+        "app": "enabled",
+        "PDE/primitive": "disabled"
       },
       "$figmaStyleReferences": {
         "focus.ring.shadow": "S:a4c63e951ee9bdf1b52c5e2d10b6834078a9418b,",
@@ -38355,7 +38688,6 @@
         "button.outlined.help.active.background": "120c6c847646d9fb5e673d1a7212226a3af58d5b",
         "button.outlined.help.border.color": "73658ec3ce31f786cd40dc8545a00acfe236d719",
         "button.outlined.help.color": "1ac63854f269f75bf667a6c1089b8187f5984e7d",
-        "button.outlined.danger.active.background": "8a10ef047a8d2c61d21cda2fedd2c206bd41fe9f",
         "button.outlined.danger.border.color": "558e31339cb54e25808b416dce5db78676b13ab0",
         "button.outlined.danger.color": "828bb4e3bfbf5c281ea2f1c63a4591e2aa94574f",
         "button.outlined.contrast.hover.background": "3994cd774d8b2f2745a9eca8cbf27d6d4e304540",
@@ -38384,7 +38716,6 @@
         "button.text.help.active.background": "bf0048448955c8e50d5b4162abea887a4cfad7a2",
         "button.text.help.color": "50d96df081b6d6f2b049846566c2d21f6cd5b81f",
         "button.text.danger.hover.background": "f240b46b959c187ca1b02786478e99e5f6180d5d",
-        "button.text.danger.active.background": "8d945e28f2cbdf73f2099db99321af1d7f044aa1",
         "button.text.danger.color": "3f9db6f88fc9adedd37526f509d57a4b514b389a",
         "button.text.plain.hover.background": "b941b6e2df4f4f9899a5c9686a28229e74cd87ec",
         "button.text.plain.active.background": "320338c2f750a775c9f5f4c443e67762d5384dcd",
@@ -40308,8 +40639,10 @@
         "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9",
         "button.outlined.primary.background": "8d700acd8a155252bb81498c25384959b130b543",
         "button.outlined.success.active.background.color": "852bfbd0c5baaf02503bbca1bd364116f4249033",
+        "button.text.success.active.color": "e77ad27d5bffe4ac96c2545494b01687ab23fe34",
         "button.outlined.danger.hover.background.color": "2874f6f652680f100f491b1c60f8fadd3c3f4d01",
-        "button.text.success.active.color": "e77ad27d5bffe4ac96c2545494b01687ab23fe34"
+        "button.outlined.danger.active.background.color": "8a10ef047a8d2c61d21cda2fedd2c206bd41fe9f",
+        "button.text.danger.active.background.color": "8d945e28f2cbdf73f2099db99321af1d7f044aa1"
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
       "$figmaModeId": "7225:1"
@@ -40328,7 +40661,8 @@
         "IA/semantic/light": "enabled",
         "IA/component": "enabled",
         "IA/component/light": "enabled",
-        "IA/primitive": "enabled"
+        "IA/primitive": "enabled",
+        "PDE/primitive": "disabled"
       },
       "$figmaStyleReferences": {},
       "$figmaVariableReferences": {}
@@ -40347,7 +40681,8 @@
         "IA/component/dark": "enabled",
         "IA/component": "enabled",
         "IA/semantic": "enabled",
-        "IA/primitive": "enabled"
+        "IA/primitive": "enabled",
+        "PDE/primitive": "disabled"
       },
       "$figmaStyleReferences": {},
       "$figmaVariableReferences": {}
@@ -40355,7 +40690,6 @@
     {
       "id": "424c6394f8ba6395b300b9c670235cc7f811c929",
       "name": "Light",
-      "group": "PDE",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -40365,10 +40699,12 @@
         "PDE/semantic": "enabled",
         "PDE/semantic/light": "enabled",
         "PDE/component": "enabled",
-        "PDE/component/light": "enabled"
+        "PDE/component/light": "enabled",
+        "PDE/primitive": "enabled"
       },
       "$figmaStyleReferences": {},
-      "$figmaVariableReferences": {}
+      "$figmaVariableReferences": {},
+      "group": "PDE"
     },
     {
       "id": "ebd0277b458ac3ce0b8882cc01d1cbe3e3f45871",
@@ -40380,7 +40716,8 @@
         "aura/semantic/dark": "enabled",
         "aura/component": "enabled",
         "aura/component/dark": "enabled",
-        "PDE/semantic": "enabled"
+        "PDE/semantic": "enabled",
+        "PDE/primitive": "disabled"
       },
       "$figmaStyleReferences": {},
       "$figmaVariableReferences": {}
@@ -40402,6 +40739,7 @@
       "IA/component",
       "IA/component/light",
       "IA/component/dark",
+      "PDE/primitive",
       "PDE/semantic",
       "PDE/semantic/light",
       "PDE/component",
