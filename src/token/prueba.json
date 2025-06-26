@@ -23485,7 +23485,7 @@
       },
       "500": {
         "$type": "color",
-        "$value": "#fff"
+        "$value": "#0098CD"
       },
       "600": {
         "$type": "color",
