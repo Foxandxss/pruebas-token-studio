@@ -36210,8 +36210,7 @@
         "aura/semantic/light": "enabled",
         "aura/component": "enabled",
         "aura/component/light": "enabled",
-        "app": "enabled",
-        "PDE/primitive": "disabled"
+        "app": "enabled"
       },
       "$figmaStyleReferences": {
         "form.field.shadow": "S:c68a04829bd172bf0a2ea10ab4246bafd74e9c5d,",
@@ -38386,8 +38385,7 @@
         "aura/semantic/dark": "enabled",
         "aura/component": "enabled",
         "aura/component/dark": "enabled",
-        "app": "enabled",
-        "PDE/primitive": "disabled"
+        "app": "enabled"
       },
       "$figmaStyleReferences": {
         "focus.ring.shadow": "S:a4c63e951ee9bdf1b52c5e2d10b6834078a9418b,",
@@ -40661,8 +40659,7 @@
         "IA/semantic/light": "enabled",
         "IA/component": "enabled",
         "IA/component/light": "enabled",
-        "IA/primitive": "enabled",
-        "PDE/primitive": "disabled"
+        "IA/primitive": "enabled"
       },
       "$figmaStyleReferences": {},
       "$figmaVariableReferences": {}
@@ -40681,8 +40678,7 @@
         "IA/component/dark": "enabled",
         "IA/component": "enabled",
         "IA/semantic": "enabled",
-        "IA/primitive": "enabled",
-        "PDE/primitive": "disabled"
+        "IA/primitive": "enabled"
       },
       "$figmaStyleReferences": {},
       "$figmaVariableReferences": {}
@@ -40716,8 +40712,7 @@
         "aura/semantic/dark": "enabled",
         "aura/component": "enabled",
         "aura/component/dark": "enabled",
-        "PDE/semantic": "enabled",
-        "PDE/primitive": "disabled"
+        "PDE/semantic": "enabled"
       },
       "$figmaStyleReferences": {},
       "$figmaVariableReferences": {}
