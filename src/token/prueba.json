@@ -22773,14 +22773,8 @@
           },
           "active": {
             "background": {
-              "color": {
-                "$type": "color",
-                "$value": "{green.100}"
-              }
-            },
-            "color": {
               "$type": "color",
-              "$value": "{green.950}"
+              "$value": "{green.200}"
             },
             "border": {
               "color": {
@@ -36051,14 +36045,8 @@
           },
           "active": {
             "background": {
-              "color": {
-                "$type": "color",
-                "$value": "{red.200}"
-              }
-            },
-            "color": {
               "$type": "color",
-              "$value": "{red.500}"
+              "$value": "{red.200}"
             }
           },
           "border": {
@@ -36113,14 +36101,8 @@
           },
           "active": {
             "background": {
-              "color": {
-                "$type": "color",
-                "$value": "{red.200}"
-              }
-            },
-            "color": {
               "$type": "color",
-              "$value": "{red.700}"
+              "$value": "{red.200}"
             }
           },
           "color": {
@@ -38366,11 +38348,11 @@
         "progressspinner.color.three": "2a84dd5cc86e276f215b1c8d5c409183e7915621",
         "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9",
         "button.outlined.primary.background": "8d700acd8a155252bb81498c25384959b130b543",
-        "button.outlined.success.active.background.color": "852bfbd0c5baaf02503bbca1bd364116f4249033",
         "button.text.success.active.color": "e77ad27d5bffe4ac96c2545494b01687ab23fe34",
         "button.outlined.danger.hover.background.color": "2874f6f652680f100f491b1c60f8fadd3c3f4d01",
-        "button.outlined.danger.active.background.color": "8a10ef047a8d2c61d21cda2fedd2c206bd41fe9f",
-        "button.text.danger.active.background.color": "8d945e28f2cbdf73f2099db99321af1d7f044aa1"
+        "button.outlined.danger.active.background": "8a10ef047a8d2c61d21cda2fedd2c206bd41fe9f",
+        "button.text.danger.active.background": "8d945e28f2cbdf73f2099db99321af1d7f044aa1",
+        "button.outlined.success.active.background": "852bfbd0c5baaf02503bbca1bd364116f4249033"
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
       "$figmaModeId": "7225:0"
@@ -40636,11 +40618,11 @@
         "progressspinner.color.three": "2a84dd5cc86e276f215b1c8d5c409183e7915621",
         "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9",
         "button.outlined.primary.background": "8d700acd8a155252bb81498c25384959b130b543",
-        "button.outlined.success.active.background.color": "852bfbd0c5baaf02503bbca1bd364116f4249033",
         "button.text.success.active.color": "e77ad27d5bffe4ac96c2545494b01687ab23fe34",
         "button.outlined.danger.hover.background.color": "2874f6f652680f100f491b1c60f8fadd3c3f4d01",
-        "button.outlined.danger.active.background.color": "8a10ef047a8d2c61d21cda2fedd2c206bd41fe9f",
-        "button.text.danger.active.background.color": "8d945e28f2cbdf73f2099db99321af1d7f044aa1"
+        "button.outlined.danger.active.background": "8a10ef047a8d2c61d21cda2fedd2c206bd41fe9f",
+        "button.text.danger.active.background": "8d945e28f2cbdf73f2099db99321af1d7f044aa1",
+        "button.outlined.success.active.background": "852bfbd0c5baaf02503bbca1bd364116f4249033"
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
       "$figmaModeId": "7225:1"
@@ -40686,6 +40668,7 @@
     {
       "id": "424c6394f8ba6395b300b9c670235cc7f811c929",
       "name": "Light",
+      "group": "PDE",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -40699,8 +40682,7 @@
         "PDE/primitive": "enabled"
       },
       "$figmaStyleReferences": {},
-      "$figmaVariableReferences": {},
-      "group": "PDE"
+      "$figmaVariableReferences": {}
     },
     {
       "id": "ebd0277b458ac3ce0b8882cc01d1cbe3e3f45871",
