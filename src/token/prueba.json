@@ -22530,7 +22530,7 @@
         "border": {
           "color": {
             "$type": "color",
-            "$value": "{surface.950}"
+            "$value": "{neutral.900}"
           }
         },
         "color": {
