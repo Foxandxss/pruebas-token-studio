@@ -22726,7 +22726,7 @@
           "active": {
             "background": {
               "$type": "color",
-              "$value": "{primary.100}"
+              "$value": "{primary.200}"
             }
           },
           "border": {
@@ -22840,6 +22840,34 @@
             "$value": "{surface.0}"
           }
         },
+        "contrast": {
+          "hover": {
+            "background": {
+              "$type": "color",
+              "$value": "{surface.50}"
+            }
+          },
+          "active": {
+            "background": {
+              "$type": "color",
+              "$value": "{surface.100}"
+            }
+          },
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{surface.700}"
+            }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{surface.950}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.0}"
+          }
+        },
         "disabled": {
           "border": {
             "color": {
@@ -22850,6 +22878,10 @@
           "color": {
             "$type": "color",
             "$value": "{gray.800}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.0}"
           }
         }
       },
