@@ -21844,6 +21844,7 @@
       }
     }
   },
+  "aura core": {},
   "IA/primitive": {
     "green": {
       "50": {
@@ -36233,14 +36234,14 @@
     {
       "id": "ae108eb486424d2547da3f55531d4243d09864d8",
       "name": "Light",
-      "group": "Aura",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
         "aura/semantic/light": "enabled",
         "aura/component": "enabled",
         "aura/component/light": "enabled",
-        "app": "enabled"
+        "app": "enabled",
+        "aura core": "enabled"
       },
       "$figmaStyleReferences": {
         "form.field.shadow": "S:c68a04829bd172bf0a2ea10ab4246bafd74e9c5d,",
@@ -38403,19 +38404,20 @@
         "button.outlined.danger.color": "828bb4e3bfbf5c281ea2f1c63a4591e2aa94574f"
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
-      "$figmaModeId": "7225:0"
+      "$figmaModeId": "7225:0",
+      "group": "Aura"
     },
     {
       "id": "557881c2e0bfff67508b33ad086475724247aa56",
       "name": "Dark",
-      "group": "Aura",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
         "aura/semantic/dark": "enabled",
         "aura/component": "enabled",
         "aura/component/dark": "enabled",
-        "app": "enabled"
+        "app": "enabled",
+        "aura core": "enabled"
       },
       "$figmaStyleReferences": {
         "focus.ring.shadow": "S:a4c63e951ee9bdf1b52c5e2d10b6834078a9418b,",
@@ -40673,12 +40675,12 @@
         "button.outlined.danger.color": "828bb4e3bfbf5c281ea2f1c63a4591e2aa94574f"
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
-      "$figmaModeId": "7225:1"
+      "$figmaModeId": "7225:1",
+      "group": "Aura"
     },
     {
       "id": "99598a4201fd994b812f00d5b98c90c2e8cbea6f",
       "name": "Light",
-      "group": "IA",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -40689,15 +40691,16 @@
         "IA/semantic/light": "enabled",
         "IA/component": "enabled",
         "IA/component/light": "enabled",
-        "IA/primitive": "enabled"
+        "IA/primitive": "enabled",
+        "aura core": "enabled"
       },
       "$figmaStyleReferences": {},
-      "$figmaVariableReferences": {}
+      "$figmaVariableReferences": {},
+      "group": "IA"
     },
     {
       "id": "67e5ade345259c213c295649ab6e9282715a06b0",
       "name": "Dark",
-      "group": "IA",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -40708,15 +40711,16 @@
         "IA/component/dark": "enabled",
         "IA/component": "enabled",
         "IA/semantic": "enabled",
-        "IA/primitive": "enabled"
+        "IA/primitive": "enabled",
+        "aura core": "enabled"
       },
       "$figmaStyleReferences": {},
-      "$figmaVariableReferences": {}
+      "$figmaVariableReferences": {},
+      "group": "IA"
     },
     {
       "id": "424c6394f8ba6395b300b9c670235cc7f811c929",
       "name": "Light",
-      "group": "PDE",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -40727,25 +40731,28 @@
         "PDE/semantic/light": "enabled",
         "PDE/component": "enabled",
         "PDE/component/light": "enabled",
-        "PDE/primitive": "enabled"
+        "PDE/primitive": "enabled",
+        "aura core": "enabled"
       },
       "$figmaStyleReferences": {},
-      "$figmaVariableReferences": {}
+      "$figmaVariableReferences": {},
+      "group": "PDE"
     },
     {
       "id": "ebd0277b458ac3ce0b8882cc01d1cbe3e3f45871",
       "name": "Dark",
-      "group": "PDE",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
         "aura/semantic/dark": "enabled",
         "aura/component": "enabled",
         "aura/component/dark": "enabled",
-        "PDE/semantic": "enabled"
+        "PDE/semantic": "enabled",
+        "aura core": "enabled"
       },
       "$figmaStyleReferences": {},
-      "$figmaVariableReferences": {}
+      "$figmaVariableReferences": {},
+      "group": "PDE"
     }
   ],
   "$metadata": {
@@ -40757,6 +40764,7 @@
       "aura/component",
       "aura/component/light",
       "aura/component/dark",
+      "aura core",
       "IA/primitive",
       "IA/semantic",
       "IA/semantic/light",
