@@ -23266,6 +23266,10 @@
           "color": {
             "$type": "color",
             "$value": "{primary.color}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{primary.950}"
           }
         },
         "secondary": {
@@ -23290,6 +23294,10 @@
           "color": {
             "$type": "color",
             "$value": "{surface.50}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.950}"
           }
         },
         "success": {
@@ -23326,6 +23334,10 @@
           "color": {
             "$type": "color",
             "$value": "{green.600}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.950}"
           }
         },
         "danger": {
@@ -23356,6 +23368,10 @@
           "color": {
             "$type": "color",
             "$value": "{red.300}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{red.950}"
           }
         },
         "contrast": {
@@ -23368,7 +23384,7 @@
           "active": {
             "background": {
               "$type": "color",
-              "$value": "{surface.950}"
+              "$value": "{neutral.800}"
             }
           },
           "border": {
@@ -23380,6 +23396,10 @@
           "color": {
             "$type": "color",
             "$value": "{surface.0}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.950}"
           }
         },
         "disabled": {
