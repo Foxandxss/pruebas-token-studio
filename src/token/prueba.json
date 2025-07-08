@@ -22027,7 +22027,7 @@
       },
       "950": {
         "$type": "color",
-        "$value": "#3D3B3B"
+        "$value": "#0a0a0a"
       }
     }
   },
@@ -22198,7 +22198,7 @@
       "contrast": {
         "color": {
           "$type": "color",
-          "$value": "{surface.950}"
+          "$value": "{gray.950}"
         }
       },
       "hover": {
@@ -23083,6 +23083,10 @@
               "$value": "{gray.200}"
             }
           }
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{gray.950}"
         }
       },
       "success": {
