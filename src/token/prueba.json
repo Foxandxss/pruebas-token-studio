@@ -22050,11 +22050,11 @@
         },
         "lg": {
           "$type": "borderRadius",
-          "$value": "24px"
+          "$value": "12px"
         },
         "xl": {
           "$type": "borderRadius",
-          "$value": "12px"
+          "$value": "24px"
         }
       }
     }
@@ -22180,7 +22180,7 @@
         "border": {
           "radius": {
             "$type": "borderRadius",
-            "$value": "{border.radius.md}"
+            "$value": "{border.radius.xl}"
           }
         },
         "focus": {
