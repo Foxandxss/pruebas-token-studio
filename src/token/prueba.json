@@ -22038,7 +22038,7 @@
         },
         "xs": {
           "$type": "borderRadius",
-          "$value": "24px"
+          "$value": "6px"
         },
         "sm": {
           "$type": "borderRadius",
@@ -22046,7 +22046,7 @@
         },
         "md": {
           "$type": "borderRadius",
-          "$value": "24px"
+          "$value": "6px"
         },
         "lg": {
           "$type": "borderRadius",
@@ -24198,7 +24198,7 @@
         },
         "md": {
           "$type": "borderRadius",
-          "$value": "24px"
+          "$value": "6px"
         },
         "lg": {
           "$type": "borderRadius",
@@ -36704,6 +36704,10 @@
           "color": {
             "$type": "color",
             "$value": "{primary.color}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.0}"
           }
         },
         "danger": {
