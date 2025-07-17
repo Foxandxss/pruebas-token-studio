@@ -18093,6 +18093,10 @@
         "$type": "color",
         "$value": "rgba(0,0,0,0.1)"
       }
+    },
+    "Background": {
+      "$type": "color",
+      "$value": "{gray.50}"
     }
   },
   "aura/component/dark": {
@@ -21842,6 +21846,10 @@
         "$type": "color",
         "$value": "rgba(255,255,255,0.3)"
       }
+    },
+    "Background": {
+      "$type": "color",
+      "$value": "{gray.950}"
     }
   },
   "aura core": {},
@@ -22180,7 +22188,7 @@
         "border": {
           "radius": {
             "$type": "borderRadius",
-            "$value": "{border.radius.xl}"
+            "$value": "{border.radius.md}"
           }
         },
         "focus": {
@@ -23580,7 +23588,7 @@
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{surface.400}"
+              "$value": "{surface.500}"
             }
           },
           "color": {
@@ -23596,7 +23604,7 @@
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{neutral.900}"
+              "$value": "{surface.900}"
             }
           },
           "color": {
@@ -23612,7 +23620,7 @@
         },
         "color": {
           "$type": "color",
-          "$value": "{surface.0}"
+          "$value": "{gray.950}"
         },
         "focus": {
           "ring": {
@@ -23929,7 +23937,7 @@
           "active": {
             "background": {
               "$type": "color",
-              "$value": "{neutral.800}"
+              "$value": "{surface.900}"
             }
           },
           "border": {
@@ -24048,7 +24056,7 @@
         "hover": {
           "color": {
             "$type": "color",
-            "$value": "{primary.900}"
+            "$value": "{primary.500}"
           }
         },
         "active": {
@@ -43481,6 +43489,7 @@
         "progressspinner.color.three": "d5a3f46f74b6c2fa0a42eef007ae6ae0fbe0528e",
         "progressspinner.color.four": "c81ba7188198d0aeb41fd91a0af3e2585aca9740",
         "ripple.background": "cf015e31cedfd7756e08cdb8e70ada0ba2574c03",
+        "Background": "da00703f25cf5fb3734defeb1c22538da683cb3e",
         "button.primary.disabled.background.color": "99e2c5060a82dd495ca9af2b728c9a3f2749dde4",
         "button.primary.disabled.color": "e3a5724efa3dcf97fbaab0065351c45717df6654",
         "button.primary.disabled.border.color": "e203f1d57f9587a71bd7609a1c1a15a579d800ac",
@@ -45826,6 +45835,7 @@
         "progressspinner.color.three": "d5a3f46f74b6c2fa0a42eef007ae6ae0fbe0528e",
         "progressspinner.color.four": "c81ba7188198d0aeb41fd91a0af3e2585aca9740",
         "ripple.background": "cf015e31cedfd7756e08cdb8e70ada0ba2574c03",
+        "Background": "da00703f25cf5fb3734defeb1c22538da683cb3e",
         "button.primary.disabled.background.color": "99e2c5060a82dd495ca9af2b728c9a3f2749dde4",
         "button.primary.disabled.color": "e3a5724efa3dcf97fbaab0065351c45717df6654",
         "button.primary.disabled.border.color": "e203f1d57f9587a71bd7609a1c1a15a579d800ac",
