@@ -23368,7 +23368,7 @@
           },
           "background": {
             "$type": "color",
-            "$value": "{surface.0}"
+            "$value": "{gray.200}"
           }
         }
       },
