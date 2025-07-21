@@ -23780,18 +23780,18 @@
         "background": {
           "color": {
             "$type": "color",
-            "$value": "{gray.800}"
+            "$value": "{gray.400}"
           }
         },
         "border": {
           "color": {
             "$type": "color",
-            "$value": "{gray.800}"
+            "$value": "{gray.400}"
           }
         },
         "color": {
           "$type": "color",
-          "$value": "{gray.200}"
+          "$value": "{gray.900}"
         }
       },
       "outlined": {
