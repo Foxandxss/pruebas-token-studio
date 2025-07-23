@@ -22786,7 +22786,11 @@
           "only": {
             "width": {
               "$type": "sizing",
-              "$value": "3rem"
+              "$value": "48px"
+            },
+            "height": {
+              "$type": "sizing",
+              "$value": "48px"
             }
           }
         }
