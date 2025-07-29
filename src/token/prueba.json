@@ -36782,7 +36782,7 @@
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{red.900}"
+              "$value": "{red.700}"
             }
           },
           "color": {
@@ -36809,7 +36809,7 @@
         "border": {
           "color": {
             "$type": "color",
-            "$value": "{red.700}"
+            "$value": "{red.500}"
           }
         },
         "color": {
