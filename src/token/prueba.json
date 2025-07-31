@@ -22735,7 +22735,7 @@
         "only": {
           "width": {
             "$type": "sizing",
-            "$value": "32px"
+            "$value": "42px"
           }
         }
       },
@@ -22760,7 +22760,7 @@
           "only": {
             "width": {
               "$type": "sizing",
-              "$value": "2rem"
+              "$value": "36px"
             }
           }
         }
@@ -22786,11 +22786,7 @@
           "only": {
             "width": {
               "$type": "sizing",
-              "$value": "48px"
-            },
-            "height": {
-              "$type": "sizing",
-              "$value": "48px"
+              "$value": "54px"
             }
           }
         }
@@ -22979,6 +22975,12 @@
               "$value": "{gray.200}"
             }
           }
+        }
+      },
+      "secondary": {
+        "color": {
+          "$type": "color",
+          "$value": "{surface.950}"
         }
       },
       "contrast": {
@@ -23964,7 +23966,7 @@
           },
           "color": {
             "$type": "color",
-            "$value": "{gray.500}"
+            "$value": "{gray.800}"
           }
         }
       },
@@ -41734,6 +41736,18 @@
         "primary.800": "c658d464987e553d0fab31140699531343df1f08",
         "primary.900": "c195fbebd43a34aea19524976c32ddd523d07bc0",
         "primary.950": "c9205f614242a274e23e05a05e5c636a4f77c85f",
+        "surface.0": "ef1fab10ada198933cfa414b3ab906f738ef6fa9",
+        "surface.50": "ca2e0bf290f40f8518d9c4f794e886da83a16234",
+        "surface.100": "3687a09dc591a32230b397d0bdbfcf66dc4ca348",
+        "surface.200": "c72d2b56c2b3c81f59c9072cbe55be88a3c3c9b9",
+        "surface.300": "4fa2e880939ce787a27ae111b53cbd12a90b79b5",
+        "surface.400": "ac771132abf6c314d4631218f542ad3e841e16c7",
+        "surface.500": "beb52e2995f82c360c7ca965a5f0e737639e1b34",
+        "surface.600": "080ef523b285334b939e281b78f92b76c97791f8",
+        "surface.700": "921470cc7e76d55d7b00fc2b90cc0050cdc06a58",
+        "surface.800": "3da6a74af3a43d110e9b14611dd509cb4fa9261f",
+        "surface.900": "a35c3468606d390d285248e223876626d271d851",
+        "surface.950": "089fa48b3d1388674984163a2aea436d5f0fea25",
         "form.field.padding.x": "ff292989f9459247dafe36970f938a0fd46ae261",
         "form.field.padding.y": "4d3d78b3dbae8621bc28d6bf73fe5bd63e56342f",
         "form.field.border.radius": "4e746a666403a11494734de7daacf9ee0adf607b",
@@ -43201,6 +43215,16 @@
         "button.primary.background": "ca4748c5d60e6e1c901da29042706e852f38dd51",
         "button.primary.hover.background": "854c82ace3656d0adcc5e4b3900e50f69fadc205",
         "button.primary.hover.border.color": "649b26ab1f4debff4eadd40e9e55395c94b24749",
+        "button.secondary.background": "0d3c6476993d50886187045624f7b21eae54505a",
+        "button.secondary.hover.background": "9eda9bd159ca1fe727407eded720eab3a0af29a5",
+        "button.secondary.hover.border.color": "6eefd2c319ee6d53eef78fc3489c695f8f7e86bf",
+        "button.secondary.hover.color": "3156fb959e17b8f40b66b902b21117f154065bb8",
+        "button.secondary.active.background": "347284703b78191dd53eac0ff783fc5e96d49025",
+        "button.secondary.active.border.color": "8bd7ddaa39504d3ed352801b6d1ea9d5ad452a8a",
+        "button.secondary.active.color": "8822d1fb70866382311ecd51be0829865fecf4fa",
+        "button.secondary.border.color": "46d101023cd5b1b7fae6d3dc9f9f4ff9ea62e813",
+        "button.secondary.color": "2450218b39aa3545aa60779ab75543f49ed75a8c",
+        "button.secondary.focus.ring.color": "2cdd3d06828dd935eeeea8c5ad60bd247d563f18",
         "button.danger.background": "4fe162112e04392642a30721f3dd6fc8ddb0f032",
         "button.danger.hover.background": "9429fc45128fc0b2bce7ebef5e3092841e3aa500",
         "button.danger.hover.border.color": "a5720b15498a38ebecafe655fb45993da4f3bac4",
@@ -43219,6 +43243,10 @@
         "button.outlined.primary.border.color": "3bf89c29c68b183d26b4019a32711e65286090ff",
         "button.outlined.primary.color": "4464bdd4ed427dab10721afb3455d806d58a5971",
         "button.outlined.primary.background": "9a424ebf47614fe8fa31227f8c3f91df74f19d75",
+        "button.outlined.secondary.hover.background": "23743d3c5895dd94154de93f23cd45b0969e25e3",
+        "button.outlined.secondary.active.background": "c05060ce1708428ad3d03447c359d7b5635cb85e",
+        "button.outlined.secondary.border.color": "80ea5ad7159996a4e01c626dd926e760273e1a20",
+        "button.outlined.secondary.color": "e5ab9c05d54f2c4dd314dba5b5bd2aa9ff497732",
         "button.outlined.danger.hover.background.color": "e4543c1ee8546dca78824d1095d74baa46169b03",
         "button.outlined.danger.active.background": "d27ed19e4e3437db534582200468fa8cd91228ab",
         "button.outlined.danger.border.color": "9512de05d1781b5592ef02f76c91f22e86ea0018",
@@ -43235,18 +43263,6 @@
         "button.link.color": "65f44397b156d85474e58f2a71142b49da3079e0",
         "button.link.hover.color": "7fba55faeeac277acf0b16f929e4cd04418575c1",
         "button.link.active.color": "7907a608d8ce40681c7d5153e1c6452f88ed1d71",
-        "surface.0": "ef1fab10ada198933cfa414b3ab906f738ef6fa9",
-        "surface.50": "ca2e0bf290f40f8518d9c4f794e886da83a16234",
-        "surface.100": "3687a09dc591a32230b397d0bdbfcf66dc4ca348",
-        "surface.200": "c72d2b56c2b3c81f59c9072cbe55be88a3c3c9b9",
-        "surface.300": "4fa2e880939ce787a27ae111b53cbd12a90b79b5",
-        "surface.400": "ac771132abf6c314d4631218f542ad3e841e16c7",
-        "surface.500": "beb52e2995f82c360c7ca965a5f0e737639e1b34",
-        "surface.600": "080ef523b285334b939e281b78f92b76c97791f8",
-        "surface.700": "921470cc7e76d55d7b00fc2b90cc0050cdc06a58",
-        "surface.800": "3da6a74af3a43d110e9b14611dd509cb4fa9261f",
-        "surface.900": "a35c3468606d390d285248e223876626d271d851",
-        "surface.950": "089fa48b3d1388674984163a2aea436d5f0fea25",
         "primary.contrast.color": "e70de94849911da4768b7438de0f8a6ca37d26aa",
         "primary.hover.color": "f45e14b8078b16d7b528ff90c26d524a447e7168",
         "primary.active.color": "77aad290f7f4d0933aed048f455b3f03ee130806",
@@ -43323,16 +43339,6 @@
         "button.primary.border.color": "d519b4cb0818ffafb59e24b3d72914b7cbfb160e",
         "button.primary.color": "bebe693113337876f41e3adab9b37dbf2491da05",
         "button.primary.focus.ring.color": "d3af057d228094a01868637cc008caf69437b6a5",
-        "button.secondary.background": "0d3c6476993d50886187045624f7b21eae54505a",
-        "button.secondary.hover.background": "9eda9bd159ca1fe727407eded720eab3a0af29a5",
-        "button.secondary.hover.border.color": "6eefd2c319ee6d53eef78fc3489c695f8f7e86bf",
-        "button.secondary.hover.color": "3156fb959e17b8f40b66b902b21117f154065bb8",
-        "button.secondary.active.background": "347284703b78191dd53eac0ff783fc5e96d49025",
-        "button.secondary.active.border.color": "8bd7ddaa39504d3ed352801b6d1ea9d5ad452a8a",
-        "button.secondary.active.color": "8822d1fb70866382311ecd51be0829865fecf4fa",
-        "button.secondary.border.color": "46d101023cd5b1b7fae6d3dc9f9f4ff9ea62e813",
-        "button.secondary.color": "2450218b39aa3545aa60779ab75543f49ed75a8c",
-        "button.secondary.focus.ring.color": "2cdd3d06828dd935eeeea8c5ad60bd247d563f18",
         "button.info.background": "b9fe17e0150c99c33243104a28816597d77667aa",
         "button.info.hover.background": "aa22d30651f28b9b96125ced59bb58bd581b2352",
         "button.info.hover.border.color": "1a3a32eb9b8a974c11bb6f98ef6a916329d7022e",
@@ -43383,9 +43389,6 @@
         "button.contrast.border.color": "7545b16caec9a8120c21f6c8de925562662a3662",
         "button.contrast.color": "94addc2e26fb309a56d6dde32a5ef469e4f1d385",
         "button.contrast.focus.ring.color": "9fdc39a487a03f9974b64900c7fb65e55f0dc925",
-        "button.outlined.secondary.hover.background": "23743d3c5895dd94154de93f23cd45b0969e25e3",
-        "button.outlined.secondary.active.background": "c05060ce1708428ad3d03447c359d7b5635cb85e",
-        "button.outlined.secondary.border.color": "80ea5ad7159996a4e01c626dd926e760273e1a20",
         "button.outlined.success.hover.background": "87aa8ff4b51b9d0b2f915c996849357f9601df92",
         "button.outlined.success.active.background": "ffbb0573d3a409d983c5d8847684ba287a25da1e",
         "button.outlined.success.border.color": "8c0cd3238abf6c0ebacf50f1147fe1415f4e6ce9",
@@ -43862,8 +43865,7 @@
         "overlay.modal.border.radius": "96fd49121057e43354d9211be45babb54796bb8c",
         "overlay.modal.padding": "1ac1bd07ac27fa66cb18993a0d64ce909ac69537",
         "password.strength.weak.background": "0cf1ec3d53c2e3b1d4fe39700cabcb85bdee8c40",
-        "button.outlined.disabled.background": "2def61f8744f8e233d034294882e8e7932b7dca6",
-        "button.outlined.secondary.color": "e5ab9c05d54f2c4dd314dba5b5bd2aa9ff497732"
+        "button.outlined.disabled.background": "2def61f8744f8e233d034294882e8e7932b7dca6"
       },
       "$figmaCollectionId": "VariableCollectionId:7450:45151",
       "$figmaModeId": "7450:0"
@@ -44078,6 +44080,18 @@
         "primary.800": "c658d464987e553d0fab31140699531343df1f08",
         "primary.900": "c195fbebd43a34aea19524976c32ddd523d07bc0",
         "primary.950": "c9205f614242a274e23e05a05e5c636a4f77c85f",
+        "surface.0": "ef1fab10ada198933cfa414b3ab906f738ef6fa9",
+        "surface.50": "ca2e0bf290f40f8518d9c4f794e886da83a16234",
+        "surface.100": "3687a09dc591a32230b397d0bdbfcf66dc4ca348",
+        "surface.200": "c72d2b56c2b3c81f59c9072cbe55be88a3c3c9b9",
+        "surface.300": "4fa2e880939ce787a27ae111b53cbd12a90b79b5",
+        "surface.400": "ac771132abf6c314d4631218f542ad3e841e16c7",
+        "surface.500": "beb52e2995f82c360c7ca965a5f0e737639e1b34",
+        "surface.600": "080ef523b285334b939e281b78f92b76c97791f8",
+        "surface.700": "921470cc7e76d55d7b00fc2b90cc0050cdc06a58",
+        "surface.800": "3da6a74af3a43d110e9b14611dd509cb4fa9261f",
+        "surface.900": "a35c3468606d390d285248e223876626d271d851",
+        "surface.950": "089fa48b3d1388674984163a2aea436d5f0fea25",
         "form.field.padding.x": "ff292989f9459247dafe36970f938a0fd46ae261",
         "form.field.padding.y": "4d3d78b3dbae8621bc28d6bf73fe5bd63e56342f",
         "form.field.border.radius": "4e746a666403a11494734de7daacf9ee0adf607b",
@@ -45545,6 +45559,16 @@
         "button.primary.background": "ca4748c5d60e6e1c901da29042706e852f38dd51",
         "button.primary.hover.background": "854c82ace3656d0adcc5e4b3900e50f69fadc205",
         "button.primary.hover.border.color": "649b26ab1f4debff4eadd40e9e55395c94b24749",
+        "button.secondary.background": "0d3c6476993d50886187045624f7b21eae54505a",
+        "button.secondary.hover.background": "9eda9bd159ca1fe727407eded720eab3a0af29a5",
+        "button.secondary.hover.border.color": "6eefd2c319ee6d53eef78fc3489c695f8f7e86bf",
+        "button.secondary.hover.color": "3156fb959e17b8f40b66b902b21117f154065bb8",
+        "button.secondary.active.background": "347284703b78191dd53eac0ff783fc5e96d49025",
+        "button.secondary.active.border.color": "8bd7ddaa39504d3ed352801b6d1ea9d5ad452a8a",
+        "button.secondary.active.color": "8822d1fb70866382311ecd51be0829865fecf4fa",
+        "button.secondary.border.color": "46d101023cd5b1b7fae6d3dc9f9f4ff9ea62e813",
+        "button.secondary.color": "2450218b39aa3545aa60779ab75543f49ed75a8c",
+        "button.secondary.focus.ring.color": "2cdd3d06828dd935eeeea8c5ad60bd247d563f18",
         "button.danger.background": "4fe162112e04392642a30721f3dd6fc8ddb0f032",
         "button.danger.hover.background": "9429fc45128fc0b2bce7ebef5e3092841e3aa500",
         "button.danger.hover.border.color": "a5720b15498a38ebecafe655fb45993da4f3bac4",
@@ -45563,6 +45587,11 @@
         "button.outlined.primary.border.color": "3bf89c29c68b183d26b4019a32711e65286090ff",
         "button.outlined.primary.color": "4464bdd4ed427dab10721afb3455d806d58a5971",
         "button.outlined.primary.background": "9a424ebf47614fe8fa31227f8c3f91df74f19d75",
+        "button.outlined.secondary.hover.background": "23743d3c5895dd94154de93f23cd45b0969e25e3",
+        "button.outlined.secondary.active.background": "c05060ce1708428ad3d03447c359d7b5635cb85e",
+        "button.outlined.secondary.border.color": "80ea5ad7159996a4e01c626dd926e760273e1a20",
+        "button.outlined.secondary.color": "e5ab9c05d54f2c4dd314dba5b5bd2aa9ff497732",
+        "button.outlined.secondary.background": "002cefd11a7d8e5c609627e0e0e2c5b8adc91d49",
         "button.outlined.danger.hover.background.color": "e4543c1ee8546dca78824d1095d74baa46169b03",
         "button.outlined.danger.active.background": "d27ed19e4e3437db534582200468fa8cd91228ab",
         "button.outlined.danger.border.color": "9512de05d1781b5592ef02f76c91f22e86ea0018",
@@ -45579,18 +45608,6 @@
         "button.link.color": "65f44397b156d85474e58f2a71142b49da3079e0",
         "button.link.hover.color": "7fba55faeeac277acf0b16f929e4cd04418575c1",
         "button.link.active.color": "7907a608d8ce40681c7d5153e1c6452f88ed1d71",
-        "surface.0": "ef1fab10ada198933cfa414b3ab906f738ef6fa9",
-        "surface.50": "ca2e0bf290f40f8518d9c4f794e886da83a16234",
-        "surface.100": "3687a09dc591a32230b397d0bdbfcf66dc4ca348",
-        "surface.200": "c72d2b56c2b3c81f59c9072cbe55be88a3c3c9b9",
-        "surface.300": "4fa2e880939ce787a27ae111b53cbd12a90b79b5",
-        "surface.400": "ac771132abf6c314d4631218f542ad3e841e16c7",
-        "surface.500": "beb52e2995f82c360c7ca965a5f0e737639e1b34",
-        "surface.600": "080ef523b285334b939e281b78f92b76c97791f8",
-        "surface.700": "921470cc7e76d55d7b00fc2b90cc0050cdc06a58",
-        "surface.800": "3da6a74af3a43d110e9b14611dd509cb4fa9261f",
-        "surface.900": "a35c3468606d390d285248e223876626d271d851",
-        "surface.950": "089fa48b3d1388674984163a2aea436d5f0fea25",
         "primary.contrast.color": "e70de94849911da4768b7438de0f8a6ca37d26aa",
         "primary.hover.color": "f45e14b8078b16d7b528ff90c26d524a447e7168",
         "primary.active.color": "77aad290f7f4d0933aed048f455b3f03ee130806",
@@ -45667,16 +45684,6 @@
         "button.primary.border.color": "d519b4cb0818ffafb59e24b3d72914b7cbfb160e",
         "button.primary.color": "bebe693113337876f41e3adab9b37dbf2491da05",
         "button.primary.focus.ring.color": "d3af057d228094a01868637cc008caf69437b6a5",
-        "button.secondary.background": "0d3c6476993d50886187045624f7b21eae54505a",
-        "button.secondary.hover.background": "9eda9bd159ca1fe727407eded720eab3a0af29a5",
-        "button.secondary.hover.border.color": "6eefd2c319ee6d53eef78fc3489c695f8f7e86bf",
-        "button.secondary.hover.color": "3156fb959e17b8f40b66b902b21117f154065bb8",
-        "button.secondary.active.background": "347284703b78191dd53eac0ff783fc5e96d49025",
-        "button.secondary.active.border.color": "8bd7ddaa39504d3ed352801b6d1ea9d5ad452a8a",
-        "button.secondary.active.color": "8822d1fb70866382311ecd51be0829865fecf4fa",
-        "button.secondary.border.color": "46d101023cd5b1b7fae6d3dc9f9f4ff9ea62e813",
-        "button.secondary.color": "2450218b39aa3545aa60779ab75543f49ed75a8c",
-        "button.secondary.focus.ring.color": "2cdd3d06828dd935eeeea8c5ad60bd247d563f18",
         "button.info.background": "b9fe17e0150c99c33243104a28816597d77667aa",
         "button.info.hover.background": "aa22d30651f28b9b96125ced59bb58bd581b2352",
         "button.info.hover.border.color": "1a3a32eb9b8a974c11bb6f98ef6a916329d7022e",
@@ -45727,9 +45734,6 @@
         "button.contrast.border.color": "7545b16caec9a8120c21f6c8de925562662a3662",
         "button.contrast.color": "94addc2e26fb309a56d6dde32a5ef469e4f1d385",
         "button.contrast.focus.ring.color": "9fdc39a487a03f9974b64900c7fb65e55f0dc925",
-        "button.outlined.secondary.hover.background": "23743d3c5895dd94154de93f23cd45b0969e25e3",
-        "button.outlined.secondary.active.background": "c05060ce1708428ad3d03447c359d7b5635cb85e",
-        "button.outlined.secondary.border.color": "80ea5ad7159996a4e01c626dd926e760273e1a20",
         "button.outlined.success.hover.background": "87aa8ff4b51b9d0b2f915c996849357f9601df92",
         "button.outlined.success.active.background": "ffbb0573d3a409d983c5d8847684ba287a25da1e",
         "button.outlined.success.border.color": "8c0cd3238abf6c0ebacf50f1147fe1415f4e6ce9",
@@ -46208,8 +46212,7 @@
         "button.outlined.danger.hover.background": "fadbebfec9b69916316a235d37d14e44104731e9",
         "password.strength.week.background": "2e33d4232f15636460c6221dd54732c343cd4ac3",
         "button.outlined.success.active.background.color": "6054898c1447fbb915f0549a3dc0c44a9d56319a",
-        "button.text.success.active.color": "d50b057c6aa253d7438a3bdeb4ea1f3fd17bce62",
-        "button.outlined.secondary.color": "e5ab9c05d54f2c4dd314dba5b5bd2aa9ff497732"
+        "button.text.success.active.color": "d50b057c6aa253d7438a3bdeb4ea1f3fd17bce62"
       },
       "$figmaCollectionId": "VariableCollectionId:7450:45151",
       "$figmaModeId": "7450:1"
