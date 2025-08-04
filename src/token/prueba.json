@@ -22298,7 +22298,7 @@
           "hover": {
             "background": {
               "$type": "color",
-              "$value": "{surface.50}"
+              "$value": "{surface.100}"
             }
           }
         },
@@ -22520,7 +22520,7 @@
         },
         "radius": {
           "$type": "borderRadius",
-          "$value": "{form.field.border.radius}"
+          "$value": "24px"
         }
       },
       "hover": {
