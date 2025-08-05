@@ -22477,6 +22477,131 @@
           "$value": "{primary.400}"
         }
       }
+    },
+    "form": {
+      "field": {
+        "background": {
+          "$type": "color",
+          "$value": "{surface.950}"
+        },
+        "disabled": {
+          "background": {
+            "$type": "color",
+            "$value": "{gray.200}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{gray.800}"
+          }
+        },
+        "filled": {
+          "background": {
+            "$type": "color",
+            "$value": "{surface.800}"
+          },
+          "focus": {
+            "background": {
+              "$type": "color",
+              "$value": "{surface.800}"
+            }
+          },
+          "hover": {
+            "background": {
+              "$type": "color",
+              "$value": "{surface.800}"
+            }
+          }
+        },
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{surface.600}"
+          }
+        },
+        "hover": {
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{surface.500}"
+            }
+          }
+        },
+        "focus": {
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{primary.color}"
+            }
+          }
+        },
+        "invalid": {
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{red.300}"
+            }
+          },
+          "placeholder": {
+            "color": {
+              "$type": "color",
+              "$value": "{red.400}"
+            }
+          }
+        },
+        "placeholder": {
+          "color": {
+            "$type": "color",
+            "$value": "{surface.400}"
+          }
+        },
+        "float": {
+          "label": {
+            "color": {
+              "$type": "color",
+              "$value": "{surface.400}"
+            },
+            "focus": {
+              "color": {
+                "$type": "color",
+                "$value": "{surface.400}"
+              }
+            },
+            "invalid": {
+              "color": {
+                "$type": "color",
+                "$value": "{form.field.invalid.placeholder.color}"
+              }
+            },
+            "active": {
+              "color": {
+                "$type": "color",
+                "$value": "{surface.400}"
+              }
+            }
+          }
+        },
+        "icon": {
+          "color": {
+            "$type": "color",
+            "$value": "{surface.400}"
+          }
+        },
+        "shadow": {
+          "$type": "boxShadow",
+          "$value": {
+            "x": "0",
+            "y": "1",
+            "blur": "2",
+            "spread": "0",
+            "color": "rgba(18, 18, 23, 0.05)",
+            "type": "dropShadow"
+          }
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{surface.0}"
+        }
+      }
     }
   },
   "IA/component": {
@@ -22874,6 +22999,298 @@
               "$value": "{button.lg.font.size}"
             }
           }
+        }
+      }
+    },
+    "checkbox": {
+      "border": {
+        "radius": {
+          "$type": "borderRadius",
+          "$value": "{border.radius.sm}"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{form.field.border.color}"
+        }
+      },
+      "width": {
+        "$type": "sizing",
+        "$value": "1.25rem"
+      },
+      "height": {
+        "$type": "sizing",
+        "$value": "1.25rem"
+      },
+      "background": {
+        "$type": "color",
+        "$value": "{form.field.background}"
+      },
+      "checked": {
+        "background": {
+          "$type": "color",
+          "$value": "{primary.color}"
+        },
+        "hover": {
+          "background": {
+            "$type": "color",
+            "$value": "{primary.hover.color}"
+          },
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{primary.hover.color}"
+            }
+          }
+        },
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{primary.color}"
+          }
+        },
+        "focus": {
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{primary.color}"
+            }
+          }
+        },
+        "disabled": {
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{form.field.border.color}"
+            }
+          }
+        }
+      },
+      "disabled": {
+        "background": {
+          "$type": "color",
+          "$value": "{form.field.disabled.background}"
+        }
+      },
+      "filled": {
+        "background": {
+          "$type": "color",
+          "$value": "{form.field.filled.background}"
+        }
+      },
+      "hover": {
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{form.field.hover.border.color}"
+          }
+        }
+      },
+      "focus": {
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{form.field.border.color}"
+          }
+        },
+        "ring": {
+          "width": {
+            "$type": "borderWidth",
+            "$value": "{focus.ring.width}"
+          },
+          "style": {
+            "$type": "other",
+            "$value": "{focus.ring.style}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{focus.ring.color}"
+          },
+          "offset": {
+            "$type": "borderWidth",
+            "$value": "{focus.ring.offset}"
+          },
+          "shadow": {
+            "$type": "boxShadow",
+            "$value": "{focus.ring.shadow}"
+          }
+        }
+      },
+      "invalid": {
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{form.field.invalid.border.color}"
+          }
+        }
+      },
+      "shadow": {
+        "$type": "boxShadow",
+        "$value": "{form.field.shadow}"
+      },
+      "icon": {
+        "size": {
+          "$type": "sizing",
+          "$value": "0.875rem"
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{form.field.color}"
+        },
+        "checked": {
+          "color": {
+            "$type": "color",
+            "$value": "{primary.contrast.color}"
+          },
+          "hover": {
+            "color": {
+              "$type": "color",
+              "$value": "{primary.contrast.color}"
+            }
+          }
+        },
+        "disabled": {
+          "color": {
+            "$type": "color",
+            "$value": "{form.field.disabled.color}"
+          }
+        },
+        "sm": {
+          "size": {
+            "$type": "sizing",
+            "$value": "0.75rem"
+          }
+        },
+        "lg": {
+          "size": {
+            "$type": "sizing",
+            "$value": "1rem"
+          }
+        }
+      },
+      "figma": {
+        "stroke": {
+          "$type": "border",
+          "$value": {
+            "color": "{checkbox.border.color}",
+            "width": "1",
+            "style": "solid"
+          }
+        },
+        "hover": {
+          "stroke": {
+            "$type": "border",
+            "$value": {
+              "color": "{checkbox.hover.border.color}",
+              "width": "1",
+              "style": "solid"
+            }
+          }
+        },
+        "focus": {
+          "stroke": {
+            "$type": "border",
+            "$value": {
+              "color": "{checkbox.focus.border.color}",
+              "width": "1",
+              "style": "solid"
+            }
+          },
+          "ring": {
+            "stroke": {
+              "$type": "border",
+              "$value": {
+                "color": "{checkbox.focus.ring.color}",
+                "width": "{checkbox.focus.ring.width} + {checkbox.focus.ring.offset}",
+                "style": "{checkbox.focus.ring.style}"
+              }
+            },
+            "offset": {
+              "stroke": {
+                "$type": "border",
+                "$value": {
+                  "color": "{app.card.background}",
+                  "width": "{checkbox.focus.ring.offset}",
+                  "style": "solid"
+                }
+              }
+            }
+          }
+        },
+        "checked": {
+          "stroke": {
+            "$type": "border",
+            "$value": {
+              "color": "{checkbox.checked.border.color}",
+              "width": "1",
+              "style": "solid"
+            }
+          },
+          "hover": {
+            "stroke": {
+              "$type": "border",
+              "$value": {
+                "color": "{checkbox.checked.hover.border.color}",
+                "width": "1",
+                "style": "solid"
+              }
+            }
+          },
+          "focus": {
+            "stroke": {
+              "$type": "border",
+              "$value": {
+                "color": "{checkbox.checked.focus.border.color}",
+                "width": "1",
+                "style": "solid"
+              }
+            }
+          },
+          "disabled": {
+            "stroke": {
+              "$type": "border",
+              "$value": {
+                "color": "{checkbox.checked.disabled.border.color}",
+                "width": "1",
+                "style": "solid"
+              }
+            }
+          }
+        },
+        "invalid": {
+          "stroke": {
+            "$type": "border",
+            "$value": {
+              "color": "{checkbox.invalid.border.color}",
+              "width": "1",
+              "style": "solid"
+            }
+          }
+        }
+      },
+      "sm": {
+        "width": {
+          "$type": "sizing",
+          "$value": "1rem"
+        },
+        "height": {
+          "$type": "sizing",
+          "$value": "1rem"
+        }
+      },
+      "lg": {
+        "width": {
+          "$type": "sizing",
+          "$value": "1.5rem"
+        },
+        "height": {
+          "$type": "sizing",
+          "$value": "1.5rem"
+        }
+      },
+      "transition": {
+        "duration": {
+          "$type": "other",
+          "$value": "{form.field.transition.duration}"
         }
       }
     }
