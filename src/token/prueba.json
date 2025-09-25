@@ -5360,6 +5360,12 @@
       }
     },
     "card": {
+      "custom": {
+        "miguel": {
+          "$type": "color",
+          "$value": "#bada55"
+        }
+      },
       "background": {
         "$type": "color",
         "$value": "{content.background}"
@@ -12465,7 +12471,7 @@
         },
         "blur": {
           "$type": "number",
-          "$value": "8"
+          "$value": 8
         }
       },
       "action": {
@@ -14544,6 +14550,10 @@
           }
         }
       }
+    },
+    "Extented": {
+      "$type": "color",
+      "$value": "#"
     }
   },
   "aura/component/light": {
