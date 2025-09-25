@@ -5360,12 +5360,6 @@
       }
     },
     "card": {
-      "custom": {
-        "miguel": {
-          "$type": "color",
-          "$value": "#bada55"
-        }
-      },
       "background": {
         "$type": "color",
         "$value": "{content.background}"
@@ -12471,7 +12465,7 @@
         },
         "blur": {
           "$type": "number",
-          "$value": 8
+          "$value": "8"
         }
       },
       "action": {
@@ -14550,10 +14544,6 @@
           }
         }
       }
-    },
-    "Extented": {
-      "$type": "color",
-      "$value": "#"
     }
   },
   "aura/component/light": {
@@ -23377,7 +23367,7 @@
             }
           },
           "$type": "color",
-          "$value": "#bada55"
+          "$value": "{primary.color}"
         },
         "hover": {
           "background": {
@@ -23611,22 +23601,24 @@
           }
         }
       },
-      "disabled": {
-        "background": {
+      "custom": {
+        "disabled": {
+          "background": {
+            "color": {
+              "$type": "color",
+              "$value": "{gray.200}"
+            }
+          },
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{gray.200}"
+            }
+          },
           "color": {
             "$type": "color",
-            "$value": "{gray.200}"
+            "$value": "{gray.800}"
           }
-        },
-        "border": {
-          "color": {
-            "$type": "color",
-            "$value": "{gray.200}"
-          }
-        },
-        "color": {
-          "$type": "color",
-          "$value": "{gray.800}"
         }
       },
       "outlined": {
@@ -43662,9 +43654,6 @@
         "button.danger.border.color": "f7e671ead2a15b5cb619ec7109d80b7af9be419e",
         "button.danger.color": "d410a749b30ddaf0dff8df45f096d328a61cd605",
         "button.danger.focus.ring.color": "a718d2a45e8ec434bc18662df406739dd832169d",
-        "button.disabled.background.color": "a9d2dff6bbdb1d0346cf5e59767b5a5e3f984460",
-        "button.disabled.border.color": "9377729b38b2ad92e75d8aefec5d3ad50c492621",
-        "button.disabled.color": "9f2fed9d094596d2bfa97941899304f43e6cfb28",
         "button.outlined.primary.hover.background": "b00b98e1aa2a339c58ef58aa02470b739be38c23",
         "button.outlined.primary.active.background": "67ea26a8cec7eec920ab002e0268364b2dabd32a",
         "button.outlined.primary.border.color": "3bf89c29c68b183d26b4019a32711e65286090ff",
@@ -44292,7 +44281,10 @@
         "overlay.modal.border.radius": "96fd49121057e43354d9211be45babb54796bb8c",
         "overlay.modal.padding": "1ac1bd07ac27fa66cb18993a0d64ce909ac69537",
         "password.strength.weak.background": "0cf1ec3d53c2e3b1d4fe39700cabcb85bdee8c40",
-        "button.outlined.disabled.background": "2def61f8744f8e233d034294882e8e7932b7dca6"
+        "button.outlined.disabled.background": "2def61f8744f8e233d034294882e8e7932b7dca6",
+        "button.custom.disabled.background.color": "a9d2dff6bbdb1d0346cf5e59767b5a5e3f984460",
+        "button.custom.disabled.border.color": "9377729b38b2ad92e75d8aefec5d3ad50c492621",
+        "button.custom.disabled.color": "9f2fed9d094596d2bfa97941899304f43e6cfb28"
       },
       "$figmaCollectionId": "VariableCollectionId:7450:45151",
       "$figmaModeId": "7450:0"
@@ -46006,9 +45998,6 @@
         "button.danger.border.color": "f7e671ead2a15b5cb619ec7109d80b7af9be419e",
         "button.danger.color": "d410a749b30ddaf0dff8df45f096d328a61cd605",
         "button.danger.focus.ring.color": "a718d2a45e8ec434bc18662df406739dd832169d",
-        "button.disabled.background.color": "a9d2dff6bbdb1d0346cf5e59767b5a5e3f984460",
-        "button.disabled.border.color": "9377729b38b2ad92e75d8aefec5d3ad50c492621",
-        "button.disabled.color": "9f2fed9d094596d2bfa97941899304f43e6cfb28",
         "button.outlined.primary.hover.background": "b00b98e1aa2a339c58ef58aa02470b739be38c23",
         "button.outlined.primary.active.background": "67ea26a8cec7eec920ab002e0268364b2dabd32a",
         "button.outlined.primary.border.color": "3bf89c29c68b183d26b4019a32711e65286090ff",
@@ -46639,7 +46628,10 @@
         "button.outlined.danger.hover.background": "fadbebfec9b69916316a235d37d14e44104731e9",
         "password.strength.week.background": "2e33d4232f15636460c6221dd54732c343cd4ac3",
         "button.outlined.success.active.background.color": "6054898c1447fbb915f0549a3dc0c44a9d56319a",
-        "button.text.success.active.color": "d50b057c6aa253d7438a3bdeb4ea1f3fd17bce62"
+        "button.text.success.active.color": "d50b057c6aa253d7438a3bdeb4ea1f3fd17bce62",
+        "button.custom.disabled.background.color": "a9d2dff6bbdb1d0346cf5e59767b5a5e3f984460",
+        "button.custom.disabled.border.color": "9377729b38b2ad92e75d8aefec5d3ad50c492621",
+        "button.custom.disabled.color": "9f2fed9d094596d2bfa97941899304f43e6cfb28"
       },
       "$figmaCollectionId": "VariableCollectionId:7450:45151",
       "$figmaModeId": "7450:1"
@@ -46975,9 +46967,6 @@
         "button.danger.border.color": "b02e0434d2c235238c4ba98471df8f30458d1995",
         "button.danger.color": "190385c35c8595fd9088ef45006ead62bc9c87fb",
         "button.danger.focus.ring.color": "20b51bd83ecadf7673d961b69f061fc65b2118dc",
-        "button.disabled.background.color": "07783cee4d067478365b6acfc989f4538fcbf6da",
-        "button.disabled.border.color": "0d6b91634940d93d4b2b8427f3826fcb1e8b33e2",
-        "button.disabled.color": "3148f789cbb84ec53366aa9e935eac3fd994aebf",
         "button.outlined.primary.hover.background": "8bdb284401e5b511bb1471167b70d988f6b8a8d5",
         "button.outlined.primary.active.background": "5458edcb87977891067319d480facfd32576658d",
         "button.outlined.primary.border.color": "dbea1218492880f70bd131f7f56ea041ab525781",
@@ -48969,7 +48958,10 @@
         "iftalabel.input.padding.top": "9df42ea2274fd0ff9fb269e0b9f6c69fcf973e84",
         "iftalabel.input.padding.bottom": "05eddf3e8be6b6df56dd04fbca18ec4031b5318f",
         "iftalabel.figma.line.height": "bd159cfee7e1a25ff4426e15c5dc1294301ca35c",
-        "password.strength.weak.background": "3a6bd97d3d705321f7d92ed0f3fa0e661a8eac93"
+        "password.strength.weak.background": "3a6bd97d3d705321f7d92ed0f3fa0e661a8eac93",
+        "button.custom.disabled.background.color": "07783cee4d067478365b6acfc989f4538fcbf6da",
+        "button.custom.disabled.border.color": "0d6b91634940d93d4b2b8427f3826fcb1e8b33e2",
+        "button.custom.disabled.color": "3148f789cbb84ec53366aa9e935eac3fd994aebf"
       },
       "$figmaCollectionId": "VariableCollectionId:7694:12569",
       "$figmaModeId": "7694:0"
