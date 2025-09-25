@@ -23367,7 +23367,7 @@
             }
           },
           "$type": "color",
-          "$value": "{primary.color}"
+          "$value": "#bada55"
         },
         "hover": {
           "background": {
