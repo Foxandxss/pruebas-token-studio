@@ -21852,7 +21852,6 @@
       "$value": "{gray.950}"
     }
   },
-  "aura core": {},
   "IA/primitive": {
     "green": {
       "50": {
@@ -22999,6 +22998,18 @@
               "$value": "{button.lg.font.size}"
             }
           }
+        }
+      },
+      "custom": {
+        "font": {
+          "size": {
+            "$type": "fontSizes",
+            "$value": "0.875rem"
+          }
+        },
+        "transform": {
+          "$type": "textCase",
+          "$value": "uppercase"
         }
       }
     },
@@ -37450,6 +37461,12 @@
       }
     }
   },
+  "Custom": {
+    "micolor": {
+      "$type": "color",
+      "$value": "#bada55"
+    }
+  },
   "app": {
     "app": {
       "font": {
@@ -37494,6 +37511,7 @@
       }
     }
   },
+  "aura core": {},
   "$themes": [
     {
       "id": "ae108eb486424d2547da3f55531d4243d09864d8",
@@ -51298,7 +51316,6 @@
       "aura/component",
       "aura/component/light",
       "aura/component/dark",
-      "aura core",
       "IA/primitive",
       "IA/semantic",
       "IA/semantic/light",
@@ -51311,7 +51328,9 @@
       "PDE/semantic/light",
       "PDE/component",
       "PDE/component/light",
-      "app"
+      "Custom",
+      "app",
+      "aura core"
     ]
   }
 }
