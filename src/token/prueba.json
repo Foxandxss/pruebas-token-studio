@@ -23310,73 +23310,6 @@
     "button": {
       "primary": {
         "background": {
-          "secondary": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.100}"
-            },
-            "hover": {
-              "background": {
-                "$type": "color",
-                "$value": "{surface.200}"
-              },
-              "border": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{surface.200}"
-                }
-              },
-              "color": {
-                "$type": "color",
-                "$value": "{surface.700}"
-              }
-            },
-            "active": {
-              "background": {
-                "$type": "color",
-                "$value": "{surface.300}"
-              },
-              "border": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{surface.300}"
-                }
-              },
-              "color": {
-                "$type": "color",
-                "$value": "{surface.800}"
-              }
-            },
-            "border": {
-              "color": {
-                "$type": "color",
-                "$value": "{surface.100}"
-              }
-            },
-            "color": {
-              "$type": "color",
-              "$value": "{surface.600}"
-            },
-            "focus": {
-              "ring": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{surface.600}"
-                },
-                "shadow": {
-                  "$type": "boxShadow",
-                  "$value": {
-                    "x": "0",
-                    "y": "0",
-                    "blur": "0",
-                    "spread": "0",
-                    "color": "#00000000",
-                    "type": "dropShadow"
-                  }
-                }
-              }
-            }
-          },
           "$type": "color",
           "$value": "{primary.color}"
         },
@@ -23406,9 +23339,70 @@
         }
       },
       "secondary": {
+        "background": {
+          "$type": "color",
+          "$value": "{surface.100}"
+        },
+        "hover": {
+          "background": {
+            "$type": "color",
+            "$value": "{surface.200}"
+          },
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{surface.200}"
+            }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{surface.700}"
+          }
+        },
+        "active": {
+          "background": {
+            "$type": "color",
+            "$value": "{surface.300}"
+          },
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{surface.300}"
+            }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{surface.800}"
+          }
+        },
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{surface.100}"
+          }
+        },
         "color": {
           "$type": "color",
           "$value": "{surface.950}"
+        },
+        "focus": {
+          "ring": {
+            "color": {
+              "$type": "color",
+              "$value": "{surface.600}"
+            },
+            "shadow": {
+              "$type": "boxShadow",
+              "$value": {
+                "x": "0",
+                "y": "0",
+                "blur": "0",
+                "spread": "0",
+                "color": "#00000000",
+                "type": "dropShadow"
+              }
+            }
+          }
         }
       },
       "contrast": {
