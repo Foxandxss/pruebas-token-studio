@@ -23318,24 +23318,6 @@
             "$type": "color",
             "$value": "{primary.hover.color}"
           }
-        },
-        "disabled": {
-          "background": {
-            "color": {
-              "$type": "color",
-              "$value": "{gray.200}"
-            }
-          },
-          "color": {
-            "$type": "color",
-            "$value": "{gray.800}"
-          },
-          "border": {
-            "color": {
-              "$type": "color",
-              "$value": "{gray.200}"
-            }
-          }
         }
       },
       "secondary": {
@@ -23606,38 +23588,12 @@
           }
         }
       },
-      "custom": {
-        "disabled": {
-          "background": {
-            "color": {
-              "$type": "color",
-              "$value": "{gray.200}"
-            }
-          },
-          "border": {
-            "color": {
-              "$type": "color",
-              "$value": "{gray.200}"
-            }
-          },
-          "color": {
-            "$type": "color",
-            "$value": "{gray.800}"
-          }
-        }
-      },
       "outlined": {
         "primary": {
           "hover": {
             "background": {
               "$type": "color",
               "$value": "{primary.50}"
-            },
-            "color": {
-              "background": {
-                "$type": "color",
-                "$value": "{primary.700}"
-              }
             }
           },
           "active": {
@@ -23651,10 +23607,6 @@
               "$type": "color",
               "$value": "{primary.color}"
             }
-          },
-          "background": {
-            "$type": "color",
-            "$value": "{primary.100}"
           },
           "color": {
             "$type": "color",
@@ -23780,22 +23732,6 @@
             "$type": "color",
             "$value": "{surface.0}"
           }
-        },
-        "disabled": {
-          "border": {
-            "color": {
-              "$type": "color",
-              "$value": "{gray.800}"
-            }
-          },
-          "color": {
-            "$type": "color",
-            "$value": "{gray.800}"
-          },
-          "background": {
-            "$type": "color",
-            "$value": "{gray.200}"
-          }
         }
       },
       "text": {
@@ -23870,12 +23806,6 @@
             "$type": "color",
             "$value": "{surface.950}"
           }
-        },
-        "disabled": {
-          "color": {
-            "$type": "color",
-            "$value": "{gray.800}"
-          }
         }
       },
       "link": {
@@ -23893,6 +23823,62 @@
           "color": {
             "$type": "color",
             "$value": "{primary.color}"
+          }
+        }
+      },
+      "Custom": {
+        "Disabled": {
+          "background": {
+            "$type": "color",
+            "$value": "{gray.200}"
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{gray.800}"
+          },
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{gray.200}"
+            }
+          }
+        },
+        "Outlined": {
+          "Primary": {
+            "background": {
+              "$type": "color",
+              "$value": "{primary.100}"
+            },
+            "hover": {
+              "color": {
+                "$type": "color",
+                "$value": "{primary.700}"
+              }
+            }
+          },
+          "Disabled": {
+            "border": {
+              "color": {
+                "$type": "color",
+                "$value": "{gray.800}"
+              }
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{gray.800}"
+            },
+            "background": {
+              "$type": "color",
+              "$value": "{gray.200}"
+            }
+          }
+        },
+        "Text": {
+          "Disabled": {
+            "color": {
+              "$type": "color",
+              "$value": "{gray.800}"
+            }
           }
         }
       }
