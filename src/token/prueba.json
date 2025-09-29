@@ -23535,18 +23535,6 @@
             }
           }
         }
-      },
-      "custom": {
-        "font": {
-          "size": {
-            "value": "0.875rem",
-            "type": "fontSizes"
-          }
-        },
-        "transform": {
-          "value": "uppercase",
-          "type": "textCase"
-        }
       }
     },
     "checkbox": {
@@ -24364,12 +24352,6 @@
             "background": {
               "value": "{primary.100}",
               "type": "color"
-            },
-            "hover": {
-              "color": {
-                "value": "{primary.700}",
-                "type": "color"
-              }
             }
           },
           "success": {
@@ -24921,24 +24903,6 @@
         }
       },
       "custom": {
-        "disabled": {
-          "background": {
-            "color": {
-              "value": "{gray.400}",
-              "type": "color"
-            }
-          },
-          "border": {
-            "color": {
-              "value": "{gray.400}",
-              "type": "color"
-            }
-          },
-          "color": {
-            "value": "{gray.900}",
-            "type": "color"
-          }
-        },
         "secondary": {
           "background": {
             "value": "{surface.100}",
@@ -25004,6 +24968,24 @@
                 "type": "boxShadow"
               }
             }
+          }
+        },
+        "disabled": {
+          "background": {
+            "color": {
+              "value": "{gray.400}",
+              "type": "color"
+            }
+          },
+          "border": {
+            "color": {
+              "value": "{gray.400}",
+              "type": "color"
+            }
+          },
+          "color": {
+            "value": "{gray.900}",
+            "type": "color"
           }
         },
         "outlined": {
