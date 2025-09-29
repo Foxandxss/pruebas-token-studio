@@ -24737,10 +24737,6 @@
           "color": {
             "value": "{primary.color}",
             "type": "color"
-          },
-          "background": {
-            "value": "{surface.950}",
-            "type": "color"
           }
         },
         "secondary": {
@@ -24765,10 +24761,6 @@
           "color": {
             "value": "{surface.50}",
             "type": "color"
-          },
-          "background": {
-            "value": "{surface.950}",
-            "type": "color"
           }
         },
         "success": {
@@ -24786,10 +24778,6 @@
           },
           "color": {
             "value": "{green.400}",
-            "type": "color"
-          },
-          "background": {
-            "value": "{surface.950}",
             "type": "color"
           }
         },
@@ -24815,10 +24803,6 @@
           "color": {
             "value": "{red.400}",
             "type": "color"
-          },
-          "background": {
-            "value": "{surface.950}",
-            "type": "color"
           }
         },
         "contrast": {
@@ -24842,10 +24826,6 @@
           },
           "color": {
             "value": "{surface.0}",
-            "type": "color"
-          },
-          "background": {
-            "value": "{surface.950}",
             "type": "color"
           }
         }
@@ -25077,14 +25057,6 @@
             "color": {
               "value": "{gray.500}",
               "type": "color"
-            }
-          },
-          "success": {
-            "active": {
-              "color": {
-                "value": "{surface.900}",
-                "type": "color"
-              }
             }
           }
         }
@@ -46988,12 +46960,10 @@
         "button.outlined.primary.active.background": "67ea26a8cec7eec920ab002e0268364b2dabd32a",
         "button.outlined.primary.border.color": "3bf89c29c68b183d26b4019a32711e65286090ff",
         "button.outlined.primary.color": "4464bdd4ed427dab10721afb3455d806d58a5971",
-        "button.outlined.primary.background": "9a424ebf47614fe8fa31227f8c3f91df74f19d75",
         "button.outlined.secondary.hover.background": "23743d3c5895dd94154de93f23cd45b0969e25e3",
         "button.outlined.secondary.active.background": "c05060ce1708428ad3d03447c359d7b5635cb85e",
         "button.outlined.secondary.border.color": "80ea5ad7159996a4e01c626dd926e760273e1a20",
         "button.outlined.secondary.color": "e5ab9c05d54f2c4dd314dba5b5bd2aa9ff497732",
-        "button.outlined.secondary.background": "002cefd11a7d8e5c609627e0e0e2c5b8adc91d49",
         "button.outlined.danger.hover.background.color": "e4543c1ee8546dca78824d1095d74baa46169b03",
         "button.outlined.danger.active.background": "d27ed19e4e3437db534582200468fa8cd91228ab",
         "button.outlined.danger.border.color": "9512de05d1781b5592ef02f76c91f22e86ea0018",
@@ -47390,9 +47360,6 @@
         "button.primary.disabled.border.color": "e203f1d57f9587a71bd7609a1c1a15a579d800ac",
         "button.outlined.primary.hover.color.background": "99687d3b963b4ce2259ba8b674ffefe7d612c1cf",
         "button.outlined.success.active.border.color": "bf702335cdde9dddad2173c7bd115c57b8f27968",
-        "button.outlined.success.background": "772f13e61e957324f69c278511b3a8fa4833868d",
-        "button.outlined.danger.background": "3a4f22819eb940823c4fc6524128b06928201869",
-        "button.outlined.contrast.background": "6f6a2fb7825d961afa2f106a076b9962ca5df70c",
         "emerald.50": "a0951a5093ad8feb49ecbaa68e4b38218280b2ef",
         "emerald.100": "7ef1e5f1f4353a923abcfcc2b129234f0d870f5e",
         "emerald.200": "d0d9d5cf67230825d8064568ec0d497961518c41",
