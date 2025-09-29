@@ -23840,6 +23840,10 @@
           "type": "other"
         }
       }
+    },
+    "Proeduca": {
+      "value": "Proeduca Sans",
+      "type": "fontFamilies"
     }
   },
   "IA/component/light": {
