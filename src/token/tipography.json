@@ -5702,6 +5702,13 @@
       }
     },
     "progressbar": {
+      "value": {
+        "background": {
+          "value": "{primary.color}",
+          "type": "color"
+        }
+      },
+      "type": "other",
       "background": {
         "value": "{content.border.color}",
         "type": "color"
@@ -5710,12 +5717,6 @@
         "radius": {
           "value": "{content.border.radius}",
           "type": "borderRadius"
-        }
-      },
-      "value": {
-        "background": {
-          "value": "{primary.color}",
-          "type": "color"
         }
       },
       "label": {
@@ -5737,8 +5738,7 @@
       "height": {
         "value": "1.25rem",
         "type": "sizing"
-      },
-      "type": "other"
+      }
     },
     "message": {
       "border": {
@@ -7424,6 +7424,13 @@
       }
     },
     "knob": {
+      "value": {
+        "background": {
+          "value": "{primary.color}",
+          "type": "color"
+        }
+      },
+      "type": "other",
       "focus": {
         "ring": {
           "width": {
@@ -7472,12 +7479,6 @@
           }
         }
       },
-      "value": {
-        "background": {
-          "value": "{primary.color}",
-          "type": "color"
-        }
-      },
       "range": {
         "background": {
           "value": "{content.border.color}",
@@ -7495,8 +7496,7 @@
           "value": "{transition.duration}",
           "type": "other"
         }
-      },
-      "type": "other"
+      }
     },
     "listbox": {
       "background": {
@@ -25367,12 +25367,6 @@
           }
         },
         "outlined": {
-          "primary": {
-            "background": {
-              "value": "{primary.100}",
-              "type": "color"
-            }
-          },
           "success": {
             "background": {
               "value": "{surface.0}",
@@ -25388,10 +25382,6 @@
             }
           },
           "danger": {
-            "background": {
-              "value": "{surface.0}",
-              "type": "color"
-            },
             "hover": {
               "color": {
                 "value": "{red.700}",
@@ -25414,10 +25404,6 @@
             },
             "color": {
               "value": "{gray.800}",
-              "type": "color"
-            },
-            "background": {
-              "value": "{gray.200}",
               "type": "color"
             }
           }
@@ -29237,6 +29223,13 @@
       }
     },
     "progressbar": {
+      "value": {
+        "background": {
+          "value": "{primary.color}",
+          "type": "color"
+        }
+      },
+      "type": "other",
       "background": {
         "value": "{content.border.color}",
         "type": "color"
@@ -29245,12 +29238,6 @@
         "radius": {
           "value": "{content.border.radius}",
           "type": "borderRadius"
-        }
-      },
-      "value": {
-        "background": {
-          "value": "{primary.color}",
-          "type": "color"
         }
       },
       "label": {
@@ -29272,8 +29259,7 @@
       "height": {
         "value": "1.25rem",
         "type": "sizing"
-      },
-      "type": "other"
+      }
     },
     "message": {
       "border": {
@@ -30959,6 +30945,13 @@
       }
     },
     "knob": {
+      "value": {
+        "background": {
+          "value": "{primary.color}",
+          "type": "color"
+        }
+      },
+      "type": "other",
       "focus": {
         "ring": {
           "width": {
@@ -31007,12 +31000,6 @@
           }
         }
       },
-      "value": {
-        "background": {
-          "value": "{primary.color}",
-          "type": "color"
-        }
-      },
       "range": {
         "background": {
           "value": "{content.border.color}",
@@ -31030,8 +31017,7 @@
           "value": "{transition.duration}",
           "type": "other"
         }
-      },
-      "type": "other"
+      }
     },
     "listbox": {
       "background": {
@@ -46049,7 +46035,6 @@
         "button.custom.outlined.disabled.color": "748314ddd596f64bb898626c5167cfe8b706b965",
         "button.custom.outlined.primary.background": "114484cdb6d4b3a42011e695e0e746cee655e5c6",
         "button.custom.outlined.success.background": "12611f43872b1dc45e727bbdf95e979ad6cef472",
-        "button.custom.outlined.danger.background": "2be1153c3644fad5933e84a6f0523e5b52f73de4",
         "button.custom.outlined.contrast.background": "7b213bb19559442decb47d8a648f11803c18187f",
         "button.custom.text.disabled.color": "0c8770ec3ee0e3f849dbd5aff118fc94ac8353ae",
         "emerald.50": "2bf99fdbb87b201acf4634cf94e3604b02b8f757",
@@ -46283,8 +46268,7 @@
         "paragraph/custom/indent/0": "18268a63ea719ab0b91194407d2cda43b5a97093",
         "button.custom.disabled.background": "2007bcc2c614df5f4fb55fb06f664cb2af31b260",
         "button.custom.outlined.success.active.border.color": "cb0805dd5ba16780043881458117ef4c151dc66e",
-        "button.custom.outlined.danger.hover.color": "07dad532d2dc244b6edb5333cf3754875f586ece",
-        "button.custom.outlined.disabled.background": "a67500d6e0ba71582142a0dce1a86e802e31fad1"
+        "button.custom.outlined.danger.hover.color": "07dad532d2dc244b6edb5333cf3754875f586ece"
       },
       "$figmaCollectionId": "VariableCollectionId:10490:11867",
       "$figmaModeId": "10490:0"
