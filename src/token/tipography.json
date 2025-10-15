@@ -25368,10 +25368,6 @@
         },
         "outlined": {
           "success": {
-            "background": {
-              "value": "{surface.0}",
-              "type": "color"
-            },
             "active": {
               "border": {
                 "color": {
@@ -25387,12 +25383,6 @@
                 "value": "{red.700}",
                 "type": "color"
               }
-            }
-          },
-          "contrast": {
-            "background": {
-              "value": "{surface.0}",
-              "type": "color"
             }
           },
           "disabled": {
@@ -46012,7 +46002,6 @@
         "button.custom.outlined.disabled.border.color": "c0f903eaa028ed13e7036f59d6e824cea134671a",
         "button.custom.outlined.disabled.color": "748314ddd596f64bb898626c5167cfe8b706b965",
         "button.custom.outlined.primary.background": "114484cdb6d4b3a42011e695e0e746cee655e5c6",
-        "button.custom.outlined.success.background": "12611f43872b1dc45e727bbdf95e979ad6cef472",
         "button.custom.outlined.contrast.background": "7b213bb19559442decb47d8a648f11803c18187f",
         "button.custom.text.disabled.color": "0c8770ec3ee0e3f849dbd5aff118fc94ac8353ae",
         "emerald.50": "2bf99fdbb87b201acf4634cf94e3604b02b8f757",
