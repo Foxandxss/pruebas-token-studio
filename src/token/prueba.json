@@ -21745,7 +21745,7 @@
       "field": {
         "padding": {
           "x": {
-            "value": "16px",
+            "value": "24px",
             "type": "spacing"
           },
           "y": {
@@ -22411,7 +22411,7 @@
         }
       },
       "gap": {
-        "value": "0.5rem",
+        "value": "12px",
         "type": "spacing"
       },
       "padding": {
@@ -22441,7 +22441,7 @@
         },
         "padding": {
           "x": {
-            "value": "12px",
+            "value": "16",
             "type": "spacing"
           },
           "y": {
