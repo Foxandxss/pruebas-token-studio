@@ -21882,6 +21882,9 @@
       }
     }
   },
+  "jesus/primitive": {},
+  "jesus/semantic/dark": {},
+  "jesus/semantic/light": {},
   "$themes": [
     {
       "id": "ae108eb486424d2547da3f55531d4243d09864d8",
@@ -26338,7 +26341,10 @@
       "aura/component",
       "aura/component/light",
       "aura/component/dark",
-      "app"
+      "app",
+      "jesus/primitive",
+      "jesus/semantic/dark",
+      "jesus/semantic/light"
     ]
   }
 }
