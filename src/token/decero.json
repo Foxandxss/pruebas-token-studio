@@ -21882,10 +21882,28 @@
       }
     }
   },
-  "jesus/primitive": {},
+  "jesus/primitive": {
+    "unir": {
+      "50": {
+        "$type": "color",
+        "$value": "#0098cd"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#00f"
+      }
+    }
+  },
   "jesus/semantic": {},
   "jesus/semantic/dark": {},
-  "jesus/semantic/light": {},
+  "jesus/semantic/light": {
+    "primary": {
+      "color": {
+        "$type": "color",
+        "$value": "{unir.50}"
+      }
+    }
+  },
   "$themes": [
     {
       "id": "ae108eb486424d2547da3f55531d4243d09864d8",
