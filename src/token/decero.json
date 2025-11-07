@@ -21904,6 +21904,15 @@
       }
     }
   },
+  "jesus/component": {
+    "caja": {
+      "shadow": {
+        "$type": "boxShadow",
+        "$value": "{form.field.shadow}"
+      }
+    }
+  },
+  "jesus/component/light": {},
   "$themes": [
     {
       "id": "ae108eb486424d2547da3f55531d4243d09864d8",
@@ -26357,7 +26366,14 @@
       "selectedTokenSets": {
         "jesus/primitive": "enabled",
         "jesus/semantic": "enabled",
-        "jesus/semantic/light": "enabled"
+        "jesus/semantic/light": "enabled",
+        "aura/primitive": "enabled",
+        "aura/semantic": "enabled",
+        "aura/component": "enabled",
+        "aura/component/light": "enabled",
+        "aura/semantic/light": "enabled",
+        "jesus/component": "enabled",
+        "jesus/component/light": "enabled"
       },
       "group": "jesus"
     },
@@ -26386,7 +26402,9 @@
       "jesus/primitive",
       "jesus/semantic",
       "jesus/semantic/dark",
-      "jesus/semantic/light"
+      "jesus/semantic/light",
+      "jesus/component",
+      "jesus/component/light"
     ]
   }
 }
