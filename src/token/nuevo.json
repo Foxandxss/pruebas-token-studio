@@ -45471,353 +45471,154 @@
   "PDE/semantic": {
     "primary": {
       "50": {
-        "value": {
-          "$type": "other",
-          "$value": "#F9FCFF"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#F9FCFF"
       },
       "100": {
-        "value": {
-          "$type": "other",
-          "$value": "#E6F8FE"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#E6F8FE"
       },
       "200": {
-        "value": {
-          "$type": "other",
-          "$value": "#BDEBFA"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#BDEBFA"
       },
       "300": {
         "$extensions": {
-          "studio": {
-            "tokens": {
-              "modify": {
-                "space": "lch",
-                "$type": "lighten",
-                "$value": ""
-              }
+          "studio.tokens": {
+            "modify": {
+              "$$type": "lighten",
+              "$$value": "",
+              "space": "lch"
             }
           }
         },
-        "value": {
-          "$type": "other",
-          "$value": "#7ED3F0"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#7ED3F0"
       },
       "400": {
-        "value": {
-          "$type": "other",
-          "$value": "#4CBAE1"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#4CBAE1"
       },
       "500": {
-        "value": {
-          "$type": "other",
-          "$value": "#0098CD"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#0098CD"
       },
       "600": {
-        "value": {
-          "$type": "other",
-          "$value": "#067ABB"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#067ABB"
       },
       "700": {
-        "value": {
-          "$type": "other",
-          "$value": "#0053AF"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#0053AF"
       },
       "800": {
-        "value": {
-          "$type": "other",
-          "$value": "#034793"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#034793"
       },
       "900": {
-        "value": {
-          "$type": "other",
-          "$value": "#073676"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#073676"
       },
       "950": {
-        "value": {
-          "$type": "other",
-          "$value": "#13255A"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#13255A"
       }
     },
     "surface": {
       "0": {
-        "value": {
-          "$type": "other",
-          "$value": "#ffffff"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "#ffffff"
       },
       "50": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.50}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.50}"
       },
       "100": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.100}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.100}"
       },
       "200": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.200}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.200}"
       },
       "300": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.300}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.300}"
       },
       "400": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.400}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.400}"
       },
       "500": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.500}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.500}"
       },
       "600": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.600}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.600}"
       },
       "700": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.700}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.700}"
       },
       "800": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.800}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.800}"
       },
       "900": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.900}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.900}"
       },
       "950": {
-        "value": {
-          "$type": "other",
-          "$value": "{slate.950}"
-        },
-        "type": {
-          "$type": "other",
-          "$value": "color"
-        }
+        "$type": "color",
+        "$value": "{slate.950}"
       }
     },
     "form": {
       "field": {
         "padding": {
           "x": {
-            "value": {
-              "$type": "other",
-              "$value": "16px"
-            },
-            "type": {
-              "$type": "other",
-              "$value": "spacing"
-            }
+            "$type": "spacing",
+            "$value": "16px"
           },
           "y": {
-            "value": {
-              "$type": "other",
-              "$value": "8px"
-            },
-            "type": {
-              "$type": "other",
-              "$value": "spacing"
-            }
+            "$type": "spacing",
+            "$value": "8px"
           }
         },
         "border": {
           "radius": {
-            "value": {
-              "$type": "other",
-              "$value": "{border.radius.md}"
-            },
-            "type": {
-              "$type": "other",
-              "$value": "borderRadius"
-            }
+            "$type": "borderRadius",
+            "$value": "{border.radius.md}"
           }
         },
         "focus": {
           "ring": {
             "width": {
-              "value": {
-                "$type": "other",
-                "$value": "0"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "borderWidth"
-              }
+              "$type": "borderWidth",
+              "$value": "0"
             },
             "style": {
-              "value": {
-                "$type": "other",
-                "$value": "none"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "other"
-              }
+              "$type": "other",
+              "$value": "none"
             },
             "color": {
-              "value": {
-                "$type": "other",
-                "$value": "transparent"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "color"
-              }
+              "$type": "color",
+              "$value": "transparent"
             },
             "offset": {
-              "value": {
-                "$type": "other",
-                "$value": "0"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "borderWidth"
-              }
+              "$type": "borderWidth",
+              "$value": "0"
             },
             "shadow": {
-              "value": {
-                "x": {
-                  "$type": "other",
-                  "$value": "0"
-                },
-                "y": {
-                  "$type": "other",
-                  "$value": "0"
-                },
-                "blur": {
-                  "$type": "other",
-                  "$value": "0"
-                },
-                "spread": {
-                  "$type": "other",
-                  "$value": "0"
-                },
-                "color": {
-                  "$type": "other",
-                  "$value": "rgba(0, 0, 0, 0)"
-                }
-              },
-              "type": {
-                "$type": "other",
-                "$value": "boxShadow"
+              "$type": "boxShadow",
+              "$value": {
+                "x": "0",
+                "y": "0",
+                "blur": "0",
+                "spread": "0",
+                "color": "rgba(0, 0, 0, 0)",
+                "$$type": "dropShadow"
               }
             }
           }
@@ -45825,85 +45626,43 @@
         "sm": {
           "font": {
             "size": {
-              "value": {
-                "$type": "other",
-                "$value": "0.875rem"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "fontSizes"
-              }
+              "$type": "fontSizes",
+              "$value": "0.875rem"
             }
           },
           "padding": {
             "x": {
-              "value": {
-                "$type": "other",
-                "$value": "12px"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "spacing"
-              }
+              "$type": "spacing",
+              "$value": "12px"
             },
             "y": {
-              "value": {
-                "$type": "other",
-                "$value": "8px"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "spacing"
-              }
+              "$type": "spacing",
+              "$value": "8px"
             }
           }
         },
         "lg": {
           "font": {
             "size": {
-              "value": {
-                "$type": "other",
-                "$value": "1.125rem"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "fontSizes"
-              }
+              "$type": "fontSizes",
+              "$value": "1.125rem"
             }
           },
           "padding": {
             "x": {
-              "value": {
-                "$type": "other",
-                "$value": "24px"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "spacing"
-              }
+              "$type": "spacing",
+              "$value": "24px"
             },
             "y": {
-              "value": {
-                "$type": "other",
-                "$value": "12px"
-              },
-              "type": {
-                "$type": "other",
-                "$value": "spacing"
-              }
+              "$type": "spacing",
+              "$value": "12px"
             }
           }
         },
         "transition": {
           "duration": {
-            "value": {
-              "$type": "other",
-              "$value": "{transition.duration}"
-            },
-            "type": {
-              "$type": "other",
-              "$value": "other"
-            }
+            "$type": "other",
+            "$value": "{transition.duration}"
           }
         }
       }
