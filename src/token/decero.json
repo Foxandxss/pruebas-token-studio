@@ -21883,6 +21883,7 @@
     }
   },
   "jesus/primitive": {},
+  "jesus/semantic": {},
   "jesus/semantic/dark": {},
   "jesus/semantic/light": {},
   "$themes": [
@@ -26330,6 +26331,28 @@
         "progressspinner.color.three": "2a84dd5cc86e276f215b1c8d5c409183e7915621",
         "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9"
       }
+    },
+    {
+      "id": "463fd2d83c41bdaf76d13ab688ac21680010f934",
+      "name": "light",
+      "$figmaStyleReferences": {},
+      "selectedTokenSets": {
+        "jesus/primitive": "enabled",
+        "jesus/semantic": "enabled",
+        "jesus/semantic/light": "enabled"
+      },
+      "group": "jesus"
+    },
+    {
+      "id": "8231211c10f3c7fd4132c99b7b5e23b49f5e8de5",
+      "name": "dark",
+      "$figmaStyleReferences": {},
+      "selectedTokenSets": {
+        "jesus/primitive": "enabled",
+        "jesus/semantic": "enabled",
+        "jesus/semantic/dark": "enabled"
+      },
+      "group": "jesus"
     }
   ],
   "$metadata": {
@@ -26343,6 +26366,7 @@
       "aura/component/dark",
       "app",
       "jesus/primitive",
+      "jesus/semantic",
       "jesus/semantic/dark",
       "jesus/semantic/light"
     ]
