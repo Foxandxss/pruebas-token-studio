@@ -24502,68 +24502,6 @@
             }
           }
         },
-        "outlined": {
-          "primary": {
-            "background": {
-              "$type": "color",
-              "$value": "{primary.100}"
-            },
-            "hover": {
-              "color": {
-                "$type": "color",
-                "$value": "{primary.700}"
-              }
-            }
-          },
-          "success": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.0}"
-            },
-            "active": {
-              "border": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{green.950}"
-                }
-              }
-            }
-          },
-          "danger": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.0}"
-            },
-            "hover": {
-              "color": {
-                "$type": "color",
-                "$value": "{red.700}"
-              }
-            }
-          },
-          "contrast": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.0}"
-            }
-          },
-          "disabled": {
-            "border": {
-              "color": {
-                "$type": "color",
-                "$value": "{gray.800}"
-              }
-            },
-            "color": {
-              "$type": "color",
-              "$value": "{gray.800}"
-            },
-            "background": {
-              "$type": "color",
-              "$value": "{gray.200}"
-            }
-          }
-        },
         "text": {
           "disabled": {
             "color": {
@@ -37558,68 +37496,6 @@
           },
           "border": {
             "color": {
-              "$type": "color",
-              "$value": "{gray.200}"
-            }
-          }
-        },
-        "outlined": {
-          "primary": {
-            "background": {
-              "$type": "color",
-              "$value": "{primary.100}"
-            },
-            "hover": {
-              "color": {
-                "$type": "color",
-                "$value": "{primary.700}"
-              }
-            }
-          },
-          "success": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.0}"
-            },
-            "active": {
-              "border": {
-                "color": {
-                  "$type": "color",
-                  "$value": "{green.950}"
-                }
-              }
-            }
-          },
-          "danger": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.0}"
-            },
-            "hover": {
-              "color": {
-                "$type": "color",
-                "$value": "{red.700}"
-              }
-            }
-          },
-          "contrast": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.0}"
-            }
-          },
-          "disabled": {
-            "border": {
-              "color": {
-                "$type": "color",
-                "$value": "{gray.800}"
-              }
-            },
-            "color": {
-              "$type": "color",
-              "$value": "{gray.800}"
-            },
-            "background": {
               "$type": "color",
               "$value": "{gray.200}"
             }
