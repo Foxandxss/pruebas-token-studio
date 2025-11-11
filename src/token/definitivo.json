@@ -23706,8 +23706,10 @@
         "danger": {
           "hover": {
             "background": {
-              "value": "{red.50}",
-              "type": "color"
+              "color": {
+                "value": "{red.100}",
+                "type": "color"
+              }
             }
           },
           "active": {
