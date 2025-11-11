@@ -42017,6 +42017,24 @@
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
       "$figmaModeId": "7225:1"
+    },
+    {
+      "id": "986fe5c78c3d0ade23c64eca6a2d24e90ce44792",
+      "name": "Light",
+      "$figmaStyleReferences": {},
+      "selectedTokenSets": {
+        "aura/primitive": "enabled",
+        "aura/semantic": "enabled",
+        "aura/semantic/light": "enabled",
+        "aura/component": "enabled",
+        "aura/component/light": "enabled",
+        "IA/primitive": "enabled",
+        "IA/semantic": "enabled",
+        "IA/semantic/light": "enabled",
+        "IA/component": "enabled",
+        "IA/component/light": "enabled"
+      },
+      "group": "IA"
     }
   ],
   "$metadata": {
