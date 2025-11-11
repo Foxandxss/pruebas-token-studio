@@ -23905,6 +23905,24 @@
             }
           }
         },
+        "outlined": {
+          "disabled": {
+            "border": {
+              "color": {
+                "value": "{gray.800}",
+                "type": "color"
+              }
+            },
+            "color": {
+              "value": "{gray.800}",
+              "type": "color"
+            },
+            "background": {
+              "value": "{gray.200}",
+              "type": "color"
+            }
+          }
+        },
         "text": {
           "disabled": {
             "color": {
