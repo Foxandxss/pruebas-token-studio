@@ -23645,10 +23645,6 @@
           "color": {
             "$type": "color",
             "$value": "{primary.color}"
-          },
-          "background": {
-            "$type": "color",
-            "$value": "{surface.950}"
           }
         },
         "secondary": {
@@ -23673,10 +23669,6 @@
           "color": {
             "$type": "color",
             "$value": "{surface.50}"
-          },
-          "background": {
-            "$type": "color",
-            "$value": "{surface.950}"
           }
         },
         "success": {
@@ -23695,10 +23687,6 @@
           "color": {
             "$type": "color",
             "$value": "{green.400}"
-          },
-          "background": {
-            "$type": "color",
-            "$value": "{surface.950}"
           }
         },
         "danger": {
@@ -23723,10 +23711,6 @@
           "color": {
             "$type": "color",
             "$value": "{red.400}"
-          },
-          "background": {
-            "$type": "color",
-            "$value": "{surface.950}"
           }
         },
         "contrast": {
@@ -23751,10 +23735,6 @@
           "color": {
             "$type": "color",
             "$value": "{surface.0}"
-          },
-          "background": {
-            "$type": "color",
-            "$value": "{surface.950}"
           }
         }
       },
