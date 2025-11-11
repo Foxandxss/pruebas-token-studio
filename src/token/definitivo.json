@@ -22096,7 +22096,206 @@
       }
     }
   },
-  "IA/semantic": {},
+  "IA/semantic": {
+    "surface": {
+      "0": {
+        "$value": "#ffffff",
+        "$type": "color"
+      },
+      "50": {
+        "$value": "{slate.50}",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "{slate.100}",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "{slate.200}",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "{slate.300}",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "{slate.400}",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "{slate.500}",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "{slate.600}",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "{slate.700}",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "{slate.800}",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "{slate.900}",
+        "$type": "color"
+      },
+      "950": {
+        "$value": "{slate.950}",
+        "$type": "color"
+      }
+    },
+    "primary": {
+      "50": {
+        "$value": "#F9FCFF",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#E6EFFF",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#BAD2FF",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#8EB6FF",
+        "$type": "color",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "$type": "lighten",
+              "$value": "",
+              "space": "lch"
+            }
+          }
+        }
+      },
+      "400": {
+        "$value": "#6299FF",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#367CFF",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#0A5CF5",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#0047CC",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#0039A3",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#002B7B",
+        "$type": "color"
+      },
+      "950": {
+        "$value": "#001D52",
+        "$type": "color"
+      }
+    },
+    "form": {
+      "field": {
+        "padding": {
+          "x": {
+            "$value": "16px",
+            "$type": "spacing"
+          },
+          "y": {
+            "$value": "8px",
+            "$type": "spacing"
+          }
+        },
+        "border": {
+          "radius": {
+            "$value": "{border.radius.md}",
+            "$type": "borderRadius"
+          }
+        },
+        "focus": {
+          "ring": {
+            "width": {
+              "$value": "0",
+              "$type": "borderWidth"
+            },
+            "style": {
+              "$value": "none",
+              "$type": "other"
+            },
+            "color": {
+              "$value": "transparent",
+              "$type": "color"
+            },
+            "offset": {
+              "$value": "0",
+              "$type": "borderWidth"
+            },
+            "shadow": {
+              "$value": {
+                "x": "0",
+                "y": "0",
+                "blur": "0",
+                "spread": "0",
+                "color": "rgba(0, 0, 0, 0)",
+                "$type": "dropShadow"
+              },
+              "$type": "boxShadow"
+            }
+          }
+        },
+        "sm": {
+          "font": {
+            "size": {
+              "$value": "0.875rem",
+              "$type": "fontSizes"
+            }
+          },
+          "padding": {
+            "x": {
+              "$value": "12px",
+              "$type": "spacing"
+            },
+            "y": {
+              "$value": "8px",
+              "$type": "spacing"
+            }
+          }
+        },
+        "lg": {
+          "font": {
+            "size": {
+              "$value": "1.125rem",
+              "$type": "fontSizes"
+            }
+          },
+          "padding": {
+            "x": {
+              "$value": "24px",
+              "$type": "spacing"
+            },
+            "y": {
+              "$value": "12px",
+              "$type": "spacing"
+            }
+          }
+        },
+        "transition": {
+          "duration": {
+            "$value": "{transition.duration}",
+            "$type": "other"
+          }
+        }
+      }
+    }
+  },
   "IA/semantic/dark": {},
   "IA/semantic/light": {},
   "IA/component": {},
