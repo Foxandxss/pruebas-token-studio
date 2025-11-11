@@ -23339,6 +23339,10 @@
   "IA/component/light": {
     "button": {
       "primary": {
+        "background": {
+          "$type": "color",
+          "$value": "{primary.color}"
+        },
         "hover": {
           "background": {
             "$type": "color",
@@ -23359,7 +23363,7 @@
         },
         "color": {
           "$type": "color",
-          "$value": "{primary.700}"
+          "$value": "{primary.contrast.color}"
         }
       },
       "secondary": {
@@ -24249,6 +24253,10 @@
           "color": {
             "$type": "color",
             "$value": "{primary.color}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.950}"
           }
         },
         "secondary": {
@@ -24273,6 +24281,10 @@
           "color": {
             "$type": "color",
             "$value": "{surface.50}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.950}"
           }
         },
         "success": {
@@ -24291,6 +24303,10 @@
           "color": {
             "$type": "color",
             "$value": "{green.400}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.950}"
           }
         },
         "danger": {
@@ -24315,6 +24331,10 @@
           "color": {
             "$type": "color",
             "$value": "{red.400}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.950}"
           }
         },
         "contrast": {
@@ -24339,6 +24359,10 @@
           "color": {
             "$type": "color",
             "$value": "{surface.0}"
+          },
+          "background": {
+            "$type": "color",
+            "$value": "{surface.950}"
           }
         }
       },
@@ -42021,7 +42045,7 @@
     {
       "id": "986fe5c78c3d0ade23c64eca6a2d24e90ce44792",
       "name": "Light",
-      "$figmaStyleReferences": {},
+      "group": "IA",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -42033,6 +42057,24 @@
         "IA/semantic/light": "enabled",
         "IA/component": "enabled",
         "IA/component/light": "enabled"
+      },
+      "$figmaStyleReferences": {}
+    },
+    {
+      "id": "037e5d3390b54ed7c007b753e2ed2e7b897cbb02",
+      "name": "Dark",
+      "$figmaStyleReferences": {},
+      "selectedTokenSets": {
+        "aura/primitive": "enabled",
+        "aura/semantic": "enabled",
+        "aura/semantic/dark": "enabled",
+        "aura/component": "enabled",
+        "aura/component/dark": "enabled",
+        "IA/primitive": "enabled",
+        "IA/semantic": "enabled",
+        "IA/semantic/dark": "enabled",
+        "IA/component": "enabled",
+        "IA/component/dark": "enabled"
       },
       "group": "IA"
     }
