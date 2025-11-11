@@ -23932,6 +23932,12 @@
           }
         }
       }
+    },
+    "tooltip": {
+      "background": {
+        "value": "{primary.950}",
+        "type": "color"
+      }
     }
   },
   "IA/component/dark": {
