@@ -21882,6 +21882,13 @@
       }
     }
   },
+  "IA/primitive": {},
+  "IA/semantic": {},
+  "IA/semantic/dark": {},
+  "IA/semantic/light": {},
+  "IA/component": {},
+  "IA/component/dark": {},
+  "IA/component/light": {},
   "$themes": [
     {
       "id": "ae108eb486424d2547da3f55531d4243d09864d8",
@@ -26338,7 +26345,14 @@
       "aura/component",
       "aura/component/light",
       "aura/component/dark",
-      "app"
+      "app",
+      "IA/primitive",
+      "IA/semantic",
+      "IA/semantic/dark",
+      "IA/semantic/light",
+      "IA/component",
+      "IA/component/dark",
+      "IA/component/light"
     ]
   }
 }
