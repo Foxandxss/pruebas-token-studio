@@ -25311,16 +25311,7 @@
       },
       "300": {
         "$value": "#7ED3F0",
-        "$type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "$type": "lighten",
-              "$value": "",
-              "space": "lch"
-            }
-          }
-        }
+        "$type": "color"
       },
       "400": {
         "$value": "#4CBAE1",
