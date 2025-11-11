@@ -23782,13 +23782,13 @@
         "primary": {
           "hover": {
             "background": {
-              "value": "{primary.50}",
+              "value": "{primary.100}",
               "type": "color"
             }
           },
           "active": {
             "background": {
-              "value": "{primary.100}",
+              "value": "{primary.200}",
               "type": "color"
             }
           },
