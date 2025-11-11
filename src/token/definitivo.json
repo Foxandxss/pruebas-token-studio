@@ -23544,7 +23544,7 @@
                 "blur": "0",
                 "spread": "0",
                 "color": "#00000000",
-                "$type": "dropShadow"
+                "type": "dropShadow"
               },
               "type": "boxShadow"
             }
@@ -23611,7 +23611,7 @@
                 "blur": "0",
                 "spread": "0",
                 "color": "#00000000",
-                "$type": "dropShadow"
+                "type": "dropShadow"
               },
               "type": "boxShadow"
             }
