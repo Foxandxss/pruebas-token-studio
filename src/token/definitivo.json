@@ -23339,15 +23339,27 @@
   "IA/component/light": {
     "button": {
       "primary": {
-        "background": {
-          "value": "{primary.color}",
-          "type": "color"
-        },
         "hover": {
           "background": {
-            "value": "{primary.hover.color}",
+            "value": "{primary.50}",
             "type": "color"
           }
+        },
+        "active": {
+          "background": {
+            "value": "{primary.200}",
+            "type": "color"
+          }
+        },
+        "border": {
+          "color": {
+            "value": "{primary.color}",
+            "type": "color"
+          }
+        },
+        "color": {
+          "value": "{primary.700}",
+          "type": "color"
         }
       },
       "secondary": {
