@@ -23339,15 +23339,27 @@
   "IA/component/light": {
     "button": {
       "primary": {
-        "background": {
-          "$type": "color",
-          "$value": "{primary.900}"
-        },
         "hover": {
           "background": {
             "$type": "color",
-            "$value": "{primary.hover.color}"
+            "$value": "{primary.50}"
           }
+        },
+        "active": {
+          "background": {
+            "$type": "color",
+            "$value": "{primary.200}"
+          }
+        },
+        "border": {
+          "color": {
+            "$type": "color",
+            "$value": "{primary.color}"
+          }
+        },
+        "color": {
+          "$type": "color",
+          "$value": "{primary.700}"
         }
       },
       "secondary": {
@@ -23358,44 +23370,44 @@
         "hover": {
           "background": {
             "$type": "color",
-            "$value": "{surface.200}"
+            "$value": "{primary.100}"
           },
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{surface.200}"
+              "$value": "{primary.color}"
             }
           },
           "color": {
             "$type": "color",
-            "$value": "{surface.700}"
+            "$value": "{primary.color}"
           }
         },
         "active": {
           "background": {
             "$type": "color",
-            "$value": "{surface.300}"
+            "$value": "{primary.200}"
           },
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{surface.300}"
+              "$value": "{primary.color}"
             }
           },
           "color": {
             "$type": "color",
-            "$value": "{surface.800}"
+            "$value": "{primary.color}"
           }
         },
         "border": {
           "color": {
             "$type": "color",
-            "$value": "{surface.100}"
+            "$value": "{primary.color}"
           }
         },
         "color": {
           "$type": "color",
-          "$value": "{surface.950}"
+          "$value": "{primary.color}"
         },
         "focus": {
           "ring": {
@@ -23411,7 +23423,7 @@
                 "blur": "0",
                 "spread": "0",
                 "color": "#00000000",
-                "$type": "dropShadow"
+                "type": "dropShadow"
               }
             }
           }
@@ -23478,7 +23490,7 @@
                 "blur": "0",
                 "spread": "0",
                 "color": "#00000000",
-                "$type": "dropShadow"
+                "type": "dropShadow"
               }
             }
           }
@@ -23545,7 +23557,7 @@
                 "blur": "0",
                 "spread": "0",
                 "color": "#00000000",
-                "$type": "dropShadow"
+                "type": "dropShadow"
               }
             }
           }
@@ -23612,7 +23624,7 @@
                 "blur": "0",
                 "spread": "0",
                 "color": "#00000000",
-                "$type": "dropShadow"
+                "type": "dropShadow"
               }
             }
           }
@@ -23694,8 +23706,10 @@
         "danger": {
           "hover": {
             "background": {
-              "$type": "color",
-              "$value": "{red.50}"
+              "color": {
+                "$type": "color",
+                "$value": "{red.100}"
+              }
             }
           },
           "active": {
@@ -23738,6 +23752,30 @@
             "$type": "color",
             "$value": "{surface.950}"
           }
+        },
+        "plain": {
+          "hover": {
+            "background": {
+              "$type": "color",
+              "$value": "{surface.50}"
+            }
+          },
+          "active": {
+            "background": {
+              "$type": "color",
+              "$value": "{surface.100}"
+            }
+          },
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{surface.400}"
+            }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{surface.700}"
+          }
         }
       },
       "text": {
@@ -23745,13 +23783,13 @@
           "hover": {
             "background": {
               "$type": "color",
-              "$value": "{primary.50}"
+              "$value": "{primary.100}"
             }
           },
           "active": {
             "background": {
               "$type": "color",
-              "$value": "{primary.100}"
+              "$value": "{primary.200}"
             }
           },
           "color": {
@@ -23812,6 +23850,24 @@
             "$type": "color",
             "$value": "{surface.950}"
           }
+        },
+        "plain": {
+          "hover": {
+            "background": {
+              "$type": "color",
+              "$value": "{surface.200}"
+            }
+          },
+          "active": {
+            "background": {
+              "$type": "color",
+              "$value": "{surface.300}"
+            }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{surface.700}"
+          }
         }
       },
       "link": {
@@ -23849,6 +23905,24 @@
             }
           }
         },
+        "outlined": {
+          "disabled": {
+            "border": {
+              "color": {
+                "$type": "color",
+                "$value": "{gray.800}"
+              }
+            },
+            "color": {
+              "$type": "color",
+              "$value": "{gray.800}"
+            },
+            "background": {
+              "$type": "color",
+              "$value": "{gray.200}"
+            }
+          }
+        },
         "text": {
           "disabled": {
             "color": {
@@ -23857,6 +23931,12 @@
             }
           }
         }
+      }
+    },
+    "tooltip": {
+      "background": {
+        "$type": "color",
+        "$value": "{primary.950}"
       }
     }
   },
