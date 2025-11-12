@@ -22450,13 +22450,13 @@
       },
       "hover": {
         "color": {
-          "value": "{primary.500}",
+          "value": "{primary.400}",
           "type": "color"
         }
       },
       "active": {
         "color": {
-          "value": "{primary.400}",
+          "value": "{primary.200}",
           "type": "color"
         }
       }
@@ -23299,13 +23299,13 @@
         },
         "hover": {
           "background": {
-            "value": "{primary.50}",
+            "value": "{primary.800}",
             "type": "color"
           }
         },
         "active": {
           "background": {
-            "value": "{primary.200}",
+            "value": "{primary.700}",
             "type": "color"
           }
         },
@@ -23322,7 +23322,7 @@
       },
       "secondary": {
         "background": {
-          "value": "{surface.100}",
+          "value": "{primary.50}",
           "type": "color"
         },
         "hover": {
@@ -23343,7 +23343,7 @@
         },
         "active": {
           "background": {
-            "value": "{primary.200}",
+            "value": "{surface.200}",
             "type": "color"
           },
           "border": {
@@ -23394,12 +23394,12 @@
         },
         "hover": {
           "background": {
-            "value": "{surface.400}",
+            "value": "{surface.200}",
             "type": "color"
           },
           "border": {
             "color": {
-              "value": "{surface.400}",
+              "value": "{surface.200}",
               "type": "color"
             }
           },
@@ -23410,12 +23410,12 @@
         },
         "active": {
           "background": {
-            "value": "{neutral.900}",
+            "value": "{neutral.700}",
             "type": "color"
           },
           "border": {
             "color": {
-              "value": "{neutral.900}",
+              "value": "{neutral.700}",
               "type": "color"
             }
           },
@@ -23740,13 +23740,13 @@
         "primary": {
           "hover": {
             "background": {
-              "value": "{primary.100}",
+              "value": "{surface.100}",
               "type": "color"
             }
           },
           "active": {
             "background": {
-              "value": "{primary.200}",
+              "value": "{primary.100}",
               "type": "color"
             }
           },
