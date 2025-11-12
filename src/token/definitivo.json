@@ -22040,7 +22040,7 @@
           "type": "borderRadius"
         },
         "lg": {
-          "value": "12px",
+          "value": "18px",
           "type": "borderRadius"
         },
         "xl": {
@@ -24453,7 +24453,7 @@
         },
         "hover": {
           "color": {
-            "value": "{primary.500}",
+            "value": "{primary.color}",
             "type": "color"
           }
         },
