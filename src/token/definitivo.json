@@ -23343,7 +23343,7 @@
         },
         "active": {
           "background": {
-            "value": "{surface.200}",
+            "value": "{primary.color}",
             "type": "color"
           },
           "border": {
@@ -23353,7 +23353,7 @@
             }
           },
           "color": {
-            "value": "{primary.color}",
+            "value": "{surface.0}",
             "type": "color"
           }
         },
@@ -23394,28 +23394,28 @@
         },
         "hover": {
           "background": {
-            "value": "{surface.200}",
+            "value": "{surface.700}",
             "type": "color"
           },
           "border": {
             "color": {
-              "value": "{surface.200}",
+              "value": "{surface.700}",
               "type": "color"
             }
           },
           "color": {
-            "value": "{surface.950}",
+            "value": "{surface.0}",
             "type": "color"
           }
         },
         "active": {
           "background": {
-            "value": "{neutral.700}",
+            "value": "{surface.500}",
             "type": "color"
           },
           "border": {
             "color": {
-              "value": "{neutral.700}",
+              "value": "{surface.500}",
               "type": "color"
             }
           },
@@ -23702,7 +23702,7 @@
           },
           "border": {
             "color": {
-              "value": "{surface.700}",
+              "value": "{surface.800}",
               "type": "color"
             }
           },
@@ -23714,13 +23714,13 @@
         "plain": {
           "hover": {
             "background": {
-              "value": "{surface.50}",
+              "value": "{surface.100}",
               "type": "color"
             }
           },
           "active": {
             "background": {
-              "value": "{surface.100}",
+              "value": "{surface.200}",
               "type": "color"
             }
           },
@@ -23865,6 +23865,10 @@
         },
         "outlined": {
           "disabled": {
+            "background": {
+              "value": "{gray.200}",
+              "type": "color"
+            },
             "border": {
               "color": {
                 "value": "{gray.800}",
@@ -23873,10 +23877,6 @@
             },
             "color": {
               "value": "{gray.800}",
-              "type": "color"
-            },
-            "background": {
-              "value": "{gray.200}",
               "type": "color"
             }
           }
