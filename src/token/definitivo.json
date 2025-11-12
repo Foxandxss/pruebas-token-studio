@@ -23852,15 +23852,15 @@
             "$type": "color",
             "$value": "{gray.200}"
           },
-          "color": {
-            "$type": "color",
-            "$value": "{gray.800}"
-          },
           "border": {
             "color": {
               "$type": "color",
               "$value": "{gray.200}"
             }
+          },
+          "color": {
+            "$type": "color",
+            "$value": "{gray.800}"
           }
         },
         "outlined": {
@@ -24467,75 +24467,23 @@
       "custom": {
         "disabled": {
           "background": {
-            "color": {
-              "$type": "color",
-              "$value": "{gray.400}"
-            }
+            "$type": "color",
+            "$value": "{gray.800}"
           },
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{gray.400}"
+              "$value": "{gray.800}"
             }
           },
           "color": {
             "$type": "color",
-            "$value": "{gray.900}"
+            "$value": "{gray.400}"
           }
         },
         "secondary": {
-          "background": {
-            "$type": "color",
-            "$value": "{surface.100}"
-          },
-          "hover": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.200}"
-            },
-            "border": {
-              "color": {
-                "$type": "color",
-                "$value": "{surface.200}"
-              }
-            },
-            "color": {
-              "$type": "color",
-              "$value": "{surface.700}"
-            }
-          },
-          "active": {
-            "background": {
-              "$type": "color",
-              "$value": "{surface.300}"
-            },
-            "border": {
-              "color": {
-                "$type": "color",
-                "$value": "{surface.300}"
-              }
-            },
-            "color": {
-              "$type": "color",
-              "$value": "{surface.800}"
-            }
-          },
-          "border": {
-            "color": {
-              "$type": "color",
-              "$value": "{surface.100}"
-            }
-          },
-          "color": {
-            "$type": "color",
-            "$value": "{surface.600}"
-          },
           "focus": {
             "ring": {
-              "color": {
-                "$type": "color",
-                "$value": "{surface.600}"
-              },
               "shadow": {
                 "$type": "boxShadow",
                 "$value": {
@@ -24555,7 +24503,7 @@
             "border": {
               "color": {
                 "$type": "color",
-                "$value": "{gray.500}"
+                "$value": "{gray.400}"
               }
             },
             "color": {
@@ -27802,10 +27750,7 @@
       },
       "$type": "other",
       "$value": {
-        "background": {
-          "$value": "{primary.color}",
-          "$type": "color"
-        }
+        "background": "[object Object]"
       }
     },
     "message": {
@@ -29560,10 +29505,7 @@
       },
       "$type": "other",
       "$value": {
-        "background": {
-          "$value": "{primary.color}",
-          "$type": "color"
-        }
+        "background": "[object Object]"
       }
     },
     "listbox": {
