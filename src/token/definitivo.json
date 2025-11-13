@@ -37109,6 +37109,12 @@
           "background": {
             "$type": "color",
             "$value": "{primary.900}"
+          },
+          "border": {
+            "color": {
+              "$type": "color",
+              "$value": "{primary.900}"
+            }
           }
         }
       },
@@ -37120,44 +37126,44 @@
         "hover": {
           "background": {
             "$type": "color",
-            "$value": "{surface.200}"
+            "$value": "{primary.100}"
           },
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{surface.200}"
+              "$value": "{primary.color}"
             }
           },
           "color": {
             "$type": "color",
-            "$value": "{surface.700}"
+            "$value": "{primary.color}"
           }
         },
         "active": {
           "background": {
             "$type": "color",
-            "$value": "{surface.300}"
+            "$value": "{primary.200}"
           },
           "border": {
             "color": {
               "$type": "color",
-              "$value": "{surface.300}"
+              "$value": "{primary.color}"
             }
           },
           "color": {
             "$type": "color",
-            "$value": "{surface.800}"
+            "$value": "{primary.color}"
           }
         },
         "border": {
           "color": {
             "$type": "color",
-            "$value": "{surface.100}"
+            "$value": "{primary.color}"
           }
         },
         "color": {
           "$type": "color",
-          "$value": "{surface.950}"
+          "$value": "{primary.color}"
         },
         "focus": {
           "ring": {
@@ -42041,7 +42047,7 @@
     {
       "id": "158b00c8979979e6761f02b18326a07ade940676",
       "name": "Light",
-      "group": "PDE",
+      "$figmaStyleReferences": {},
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -42054,12 +42060,12 @@
         "PDE/component": "enabled",
         "PDE/component/light": "enabled"
       },
-      "$figmaStyleReferences": {}
+      "group": "PDE"
     },
     {
       "id": "80e908896ef1c38f0cf693bd60ac9610b7b87478",
       "name": "Dark",
-      "group": "PDE",
+      "$figmaStyleReferences": {},
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -42072,7 +42078,7 @@
         "PDE/component": "enabled",
         "PDE/component/dark": "enabled"
       },
-      "$figmaStyleReferences": {}
+      "group": "PDE"
     }
   ],
   "$metadata": {
