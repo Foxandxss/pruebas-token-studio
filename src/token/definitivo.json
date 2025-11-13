@@ -42041,7 +42041,7 @@
     {
       "id": "158b00c8979979e6761f02b18326a07ade940676",
       "name": "Light",
-      "$figmaStyleReferences": {},
+      "group": "PDE",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -42054,12 +42054,12 @@
         "PDE/component": "enabled",
         "PDE/component/light": "enabled"
       },
-      "group": "PDE"
+      "$figmaStyleReferences": {}
     },
     {
       "id": "80e908896ef1c38f0cf693bd60ac9610b7b87478",
       "name": "Dark",
-      "$figmaStyleReferences": {},
+      "group": "PDE",
       "selectedTokenSets": {
         "aura/primitive": "enabled",
         "aura/semantic": "enabled",
@@ -42072,7 +42072,7 @@
         "PDE/component": "enabled",
         "PDE/component/dark": "enabled"
       },
-      "group": "PDE"
+      "$figmaStyleReferences": {}
     }
   ],
   "$metadata": {
