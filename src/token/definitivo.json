@@ -42037,6 +42037,42 @@
         "IA/component/dark": "enabled"
       },
       "$figmaStyleReferences": {}
+    },
+    {
+      "id": "158b00c8979979e6761f02b18326a07ade940676",
+      "name": "Light",
+      "$figmaStyleReferences": {},
+      "selectedTokenSets": {
+        "aura/primitive": "enabled",
+        "aura/semantic": "enabled",
+        "aura/semantic/light": "enabled",
+        "aura/component": "enabled",
+        "aura/component/light": "enabled",
+        "PDE/primitive": "enabled",
+        "PDE/semantic": "enabled",
+        "PDE/semantic/light": "enabled",
+        "PDE/component": "enabled",
+        "PDE/component/light": "enabled"
+      },
+      "group": "PDE"
+    },
+    {
+      "id": "80e908896ef1c38f0cf693bd60ac9610b7b87478",
+      "name": "Dark",
+      "$figmaStyleReferences": {},
+      "selectedTokenSets": {
+        "aura/primitive": "enabled",
+        "aura/semantic": "enabled",
+        "aura/semantic/dark": "enabled",
+        "aura/component": "enabled",
+        "aura/component/dark": "enabled",
+        "PDE/primitive": "enabled",
+        "PDE/semantic": "enabled",
+        "PDE/semantic/dark": "enabled",
+        "PDE/component": "enabled",
+        "PDE/component/dark": "enabled"
+      },
+      "group": "PDE"
     }
   ],
   "$metadata": {
