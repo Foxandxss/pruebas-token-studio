@@ -22630,7 +22630,7 @@
         },
         "radius": {
           "$type": "borderRadius",
-          "$value": "24px"
+          "$value": "12px"
         }
       },
       "hover": {
