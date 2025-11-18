@@ -22028,7 +22028,7 @@
           "type": "borderRadius"
         },
         "sm": {
-          "value": "4px",
+          "value": "8px",
           "type": "borderRadius"
         },
         "md": {
@@ -23294,6 +23294,22 @@
         "size": {
           "value": "16px",
           "type": "fontSizes"
+        },
+        "lg": {
+          "border": {
+            "radius": {
+              "value": "{border.radius.lg}",
+              "type": "borderRadius"
+            }
+          }
+        },
+        "sm": {
+          "border": {
+            "radius": {
+              "value": "{border.radius.sm}",
+              "type": "borderRadius"
+            }
+          }
         }
       }
     },
@@ -38430,7 +38446,6 @@
         "inputtext.placeholder.color": "20f4ee7f064d6ecf9783b869a0296043fc4c2fb3",
         "inputtext.padding.x": "4487aecdafa01a58831c1770120d4109cec482ff",
         "inputtext.padding.y": "a0783025497d8279f6c378f476858c033853b4b4",
-        "inputtext.border.radius": "9b597c3ddfaedbfcf2ee18654a4b16427c769c53",
         "panel.background": "f9f63c5cd39c226c6f43e0dbf52e0b24a4d47382",
         "panel.border.color": "083d814154b5c1b2139daf1f7ebae2e4f33dddcc",
         "panel.color": "0f32175125caa0492986854caed5a4c2a508e267",
@@ -39834,7 +39849,8 @@
         "progressspinner.color.one": "ff8e1e254d1959e05d15af408a0c22a2ab845e12",
         "progressspinner.color.two": "1f56f31a202b8e5534a1600725e0f7a0fd8eb145",
         "progressspinner.color.three": "2a84dd5cc86e276f215b1c8d5c409183e7915621",
-        "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9"
+        "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9",
+        "inputtext.border.radius": "9b597c3ddfaedbfcf2ee18654a4b16427c769c53"
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
       "$figmaModeId": "7225:0"
@@ -40700,7 +40716,6 @@
         "inputtext.placeholder.color": "20f4ee7f064d6ecf9783b869a0296043fc4c2fb3",
         "inputtext.padding.x": "4487aecdafa01a58831c1770120d4109cec482ff",
         "inputtext.padding.y": "a0783025497d8279f6c378f476858c033853b4b4",
-        "inputtext.border.radius": "9b597c3ddfaedbfcf2ee18654a4b16427c769c53",
         "panel.background": "f9f63c5cd39c226c6f43e0dbf52e0b24a4d47382",
         "panel.border.color": "083d814154b5c1b2139daf1f7ebae2e4f33dddcc",
         "panel.color": "0f32175125caa0492986854caed5a4c2a508e267",
@@ -42104,7 +42119,8 @@
         "progressspinner.color.one": "ff8e1e254d1959e05d15af408a0c22a2ab845e12",
         "progressspinner.color.two": "1f56f31a202b8e5534a1600725e0f7a0fd8eb145",
         "progressspinner.color.three": "2a84dd5cc86e276f215b1c8d5c409183e7915621",
-        "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9"
+        "progressspinner.color.four": "c745dae17d337db37fddb237b971b01fe493eaa9",
+        "inputtext.border.radius": "9b597c3ddfaedbfcf2ee18654a4b16427c769c53"
       },
       "$figmaCollectionId": "VariableCollectionId:7225:3443",
       "$figmaModeId": "7225:1"
